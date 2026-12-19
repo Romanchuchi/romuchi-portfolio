@@ -15,13 +15,11 @@
           "Portfolio de Román Muñoz Soto, Técnico de Sistemas e Infraestructura IT (ASIX), AWS Certified Cloud Practitioner y estudiante de Especialización en Cloud Computing."
       },
       nav: {
-        architecture: "Arquitectura",
-        certs: "Certificados",
+        about: "Sobre mí",
         projects: "Proyectos",
-        experience: "Experiencia",
-        education: "Formación",
-        skills: "Habilidades",
-        contact: "Contacto"
+        career: "Trayectoria",
+        certs: "Certificaciones",
+        infra: "Infraestructura"
       },
       theme: {
         toDark: "Cambiar a modo oscuro",
@@ -79,6 +77,9 @@
       },
       projects: {
         sectionTitle: "Proyecto destacado",
+        sectionSub: "Proyectos reales desplegados en la nube",
+        viewDiagramBtn: "Ver diagrama de arquitectura",
+        viewRepoBtn: "Ver código en GitHub",
         p1Title: "Portfolio estático serverless + contador en AWS (esta web)",
         p1Meta: "IaC · Always Free / Coste mínimo",
         p1Intro:
@@ -91,6 +92,9 @@
           "<strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
           "<strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets."
+      },
+      career: {
+        sectionSub: "Experiencia profesional y formación académica"
       },
       exp: {
         sectionTitle: "Experiencia laboral",
@@ -157,13 +161,11 @@
           "Portfolio de Román Muñoz Soto, Tècnic de Sistemes i Infraestructura IT (ASIX), AWS Certified Cloud Practitioner i estudiant d'Especialització en Cloud Computing."
       },
       nav: {
-        architecture: "Arquitectura",
-        certs: "Certificats",
+        about: "Sobre mi",
         projects: "Projectes",
-        experience: "Experiència",
-        education: "Formació",
-        skills: "Habilitats",
-        contact: "Contacte"
+        career: "Trajectòria",
+        certs: "Certificacions",
+        infra: "Infraestructura"
       },
       theme: {
         toDark: "Canviar a mode fosc",
@@ -221,6 +223,9 @@
       },
       projects: {
         sectionTitle: "Projecte destacat",
+        sectionSub: "Projectes reals desplegats al núvol",
+        viewDiagramBtn: "Veure diagrama d'arquitectura",
+        viewRepoBtn: "Veure codi a GitHub",
         p1Title: "Portfolio estàtic serverless + comptador a AWS (aquesta web)",
         p1Meta: "IaC · Always Free / Cost mínim",
         p1Intro:
@@ -233,6 +238,9 @@
           "<strong>Comptador de visites serverless:</strong> Endpoint <code>/api/visits</code> enrutat per CloudFront cap a AWS Lambda (Python 3.12 ARM64) i Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
           "<strong>TLS, DNS i FinOps:</strong> Certificat ACM a <code>us-east-1</code>, validació DNS a Route 53 i pressupost mensual d'1,00 USD a AWS Budgets."
+      },
+      career: {
+        sectionSub: "Experiència professional i formació acadèmica"
       },
       exp: {
         sectionTitle: "Experiència laboral",
@@ -299,13 +307,11 @@
           "Portfolio of Román Muñoz Soto, IT Systems & Infrastructure Technician (ASIX), AWS Certified Cloud Practitioner, and Cloud Computing Specialization student."
       },
       nav: {
-        architecture: "Architecture",
-        certs: "Certifications",
+        about: "About me",
         projects: "Projects",
-        experience: "Experience",
-        education: "Education",
-        skills: "Skills",
-        contact: "Contact"
+        career: "Career",
+        certs: "Certifications",
+        infra: "Infrastructure"
       },
       theme: {
         toDark: "Switch to dark mode",
@@ -363,6 +369,9 @@
       },
       projects: {
         sectionTitle: "Featured Project",
+        sectionSub: "Real cloud deployments",
+        viewDiagramBtn: "View architecture diagram",
+        viewRepoBtn: "View code on GitHub",
         p1Title: "Serverless Static Portfolio + Visitor Counter on AWS (this site)",
         p1Meta: "IaC · Always Free / Minimal cost",
         p1Intro:
@@ -375,6 +384,9 @@
           "<strong>Serverless visitor counter:</strong> <code>/api/visits</code> endpoint routed through CloudFront to AWS Lambda (Python 3.12 ARM64) and Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
           "<strong>TLS, DNS & FinOps:</strong> ACM certificate in <code>us-east-1</code>, Route 53 DNS validation, and a $1.00 USD monthly alert in AWS Budgets."
+      },
+      career: {
+        sectionSub: "Work experience and academic background"
       },
       exp: {
         sectionTitle: "Work Experience",
@@ -802,7 +814,50 @@
     }
   }
 
+  const VALID_TABS = ["sobre-mi", "proyectos", "trayectoria", "certificaciones", "infraestructura"];
+
+  function switchTab(tabId, updateHash = true) {
+    const target = VALID_TABS.includes(tabId) ? tabId : "sobre-mi";
+
+    document.querySelectorAll("[data-tab-panel]").forEach((panel) => {
+      const isMatch = panel.dataset.tabPanel === target;
+      panel.hidden = !isMatch;
+      panel.classList.toggle("active", isMatch);
+    });
+
+    document.querySelectorAll(".nav-tab, .mobile-tab").forEach((btn) => {
+      const isMatch = btn.dataset.tabTarget === target;
+      btn.classList.toggle("active", isMatch);
+      if (btn.getAttribute("role") === "tab") {
+        btn.setAttribute("aria-selected", String(isMatch));
+      }
+    });
+
+    const mobileNav = document.getElementById("mobile-nav");
+    const menuToggle = document.getElementById("menu-toggle");
+    if (mobileNav && menuToggle) {
+      mobileNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+    if (updateHash) {
+      try {
+        history.replaceState(null, "", `#${target}`);
+      } catch (_) {
+        // Ignore history restrictions
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
   function initControls() {
+    document.querySelectorAll("[data-tab-target]").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        if (el.tagName === "A") e.preventDefault();
+        switchTab(el.dataset.tabTarget, true);
+      });
+    });
+
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
     });
@@ -828,12 +883,6 @@
       menuToggle.addEventListener("click", () => {
         const isOpen = mobileNav.classList.toggle("open");
         menuToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-      mobileNav.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-          mobileNav.classList.remove("open");
-          menuToggle.setAttribute("aria-expanded", "false");
-        });
       });
     }
 
@@ -895,6 +944,8 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initControls();
+    const initialHash = (window.location.hash || "").replace("#", "");
+    switchTab(VALID_TABS.includes(initialHash) ? initialHash : "sobre-mi", false);
     applyLanguage(detectInitialLang());
     selectArchNode("cloudfront");
     initVisitorCounter();
