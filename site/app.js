@@ -38,6 +38,7 @@
         lead:
           "Técnico en Administración de Sistemas Informáticos en Red (ASIX) con sólida base en administración de sistemas, redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing. Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando infraestructura Windows y Linux.",
         ctaContact: "Contactar por email",
+        ctaWhatsapp: "WhatsApp",
         ctaArch: "Explorar diagrama AWS",
         avatarHint: "Espacio para foto de perfil"
       },
@@ -135,8 +136,15 @@
         text:
           '¿Hablamos sobre sistemas, infraestructura o cloud? Puedes escribirme directamente a <a href="mailto:romanmunozsoto@gmail.com">romanmunozsoto@gmail.com</a>.',
         sendBtn: "Enviar email",
+        whatsappBtn: "WhatsApp",
         copyBtn: "Copiar email",
         copiedBtn: "¡Copiado!"
+      },
+      emailModal: {
+        title: "Contactar por email",
+        subtitle: "Elige cómo prefieres enviarme un mensaje a romanmunozsoto@gmail.com:",
+        gmailBtn: "Abrir en Gmail Web",
+        appBtn: "Abrir app de correo"
       },
       footer: {
         hosted: "Alojado en AWS (S3 + CloudFront + Lambda + DynamoDB)"
@@ -172,6 +180,7 @@
         lead:
           "Tècnic en Administració de Sistemes Informàtics en Xarxa (ASIX) amb sòlida base en administració de sistemes, xarxes i seguretat, actualment cursant el Curs d'Especialització en Cloud Computing. Compto amb 7 mesos d'experiència en entorn corporatiu donant suport a més de 200 usuaris i administrant infraestructura Windows i Linux.",
         ctaContact: "Contactar per correu",
+        ctaWhatsapp: "WhatsApp",
         ctaArch: "Explorar diagrama AWS",
         avatarHint: "Espai per a foto de perfil"
       },
@@ -269,8 +278,15 @@
         text:
           'Parlem sobre sistemes, infraestructura o cloud? Pots escriure\'m directament a <a href="mailto:romanmunozsoto@gmail.com">romanmunozsoto@gmail.com</a>.',
         sendBtn: "Enviar correu",
+        whatsappBtn: "WhatsApp",
         copyBtn: "Copiar correu",
         copiedBtn: "Copiat!"
+      },
+      emailModal: {
+        title: "Contactar per correu",
+        subtitle: "Tria com prefereixes enviar-me un missatge a romanmunozsoto@gmail.com:",
+        gmailBtn: "Obrir a Gmail Web",
+        appBtn: "Obrir app de correu"
       },
       footer: {
         hosted: "Allotjat a AWS (S3 + CloudFront + Lambda + DynamoDB)"
@@ -306,6 +322,7 @@
         lead:
           "Network & Computer Systems Administration Technician (ASIX) with a strong foundation in systems administration, networking, and security, currently completing a Specialization in Cloud Computing. I have 7 months of corporate experience supporting 200+ users and administering Windows and Linux infrastructure.",
         ctaContact: "Send an email",
+        ctaWhatsapp: "WhatsApp",
         ctaArch: "Explore AWS diagram",
         avatarHint: "Profile photo placeholder"
       },
@@ -403,8 +420,15 @@
         text:
           'Want to talk about systems, infrastructure, or cloud? You can reach me directly at <a href="mailto:romanmunozsoto@gmail.com">romanmunozsoto@gmail.com</a>.',
         sendBtn: "Send email",
+        whatsappBtn: "WhatsApp",
         copyBtn: "Copy email",
         copiedBtn: "Copied!"
+      },
+      emailModal: {
+        title: "Contact via email",
+        subtitle: "Choose how you prefer to message romanmunozsoto@gmail.com:",
+        gmailBtn: "Open in Gmail Web",
+        appBtn: "Open default mail app"
       },
       footer: {
         hosted: "Hosted on AWS (S3 + CloudFront + Lambda + DynamoDB)"
@@ -813,19 +837,59 @@
       });
     }
 
+    const handleCopyEmail = async (btn) => {
+      try {
+        await navigator.clipboard.writeText(EMAIL);
+        btn.textContent = TRANSLATIONS[currentLang].contact.copiedBtn;
+        setTimeout(() => {
+          btn.textContent = TRANSLATIONS[currentLang].contact.copyBtn;
+        }, 1800);
+      } catch (_) {
+        window.location.href = `mailto:${EMAIL}`;
+      }
+    };
+
     const copyBtn = document.getElementById("copy-email-btn");
     if (copyBtn) {
-      copyBtn.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(EMAIL);
-          copyBtn.textContent = TRANSLATIONS[currentLang].contact.copiedBtn;
-          setTimeout(() => {
-            copyBtn.textContent = TRANSLATIONS[currentLang].contact.copyBtn;
-          }, 1800);
-        } catch (_) {
-          window.location.href = `mailto:${EMAIL}`;
-        }
+      copyBtn.addEventListener("click", () => handleCopyEmail(copyBtn));
+    }
+
+    const emailModal = document.getElementById("email-modal");
+    const emailModalClose = document.getElementById("email-modal-close");
+    const modalCopyBtn = document.getElementById("modal-copy-email-btn");
+
+    const openEmailModal = () => {
+      if (!emailModal) return;
+      emailModal.hidden = false;
+    };
+
+    const closeEmailModal = () => {
+      if (!emailModal) return;
+      emailModal.hidden = true;
+    };
+
+    document.querySelectorAll(".email-trigger").forEach((btn) => {
+      btn.addEventListener("click", openEmailModal);
+    });
+
+    if (emailModalClose) {
+      emailModalClose.addEventListener("click", closeEmailModal);
+    }
+
+    if (emailModal) {
+      emailModal.addEventListener("click", (e) => {
+        if (e.target === emailModal) closeEmailModal();
       });
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && emailModal && !emailModal.hidden) {
+        closeEmailModal();
+      }
+    });
+
+    if (modalCopyBtn) {
+      modalCopyBtn.addEventListener("click", () => handleCopyEmail(modalCopyBtn));
     }
   }
 

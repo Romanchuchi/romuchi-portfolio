@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" role="img" aria-label="AWS Certified Solutions Architect Associate Badge">
+  <defs>
+    <linearGradient id="saa-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f2357"/>
+    </linearGradient>
+    <linearGradient id="saa-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <polygon points="60,4 114,34 114,98 60,128 6,98 6,34" fill="url(#saa-grad)" stroke="url(#saa-border)" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="60,12 106,38 106,94 60,120 14,94 14,38" fill="none" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="60" y="34" text-anchor="middle" fill="#ff9900" font-family="Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">aws</text>
+  <text x="60" y="49" text-anchor="middle" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.2">CERTIFIED</text>
+  <line x1="28" y1="56" x2="92" y2="56" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="60" y="72" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="10.5" font-weight="700">Solutions</text>
+  <text x="60" y="86" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="10.5" font-weight="700">Architect</text>
+  <rect x="28" y="96" width="64" height="14" rx="7" fill="#1d4ed8"/>
+  <text x="60" y="106" text-anchor="middle" fill="#eff6ff" font-family="Arial, sans-serif" font-size="6.8" font-weight="700" letter-spacing="0.7">ASSOCIATE</text>
+</svg>

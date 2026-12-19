@@ -102,7 +102,13 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:romanmunozsoto@gmail.com" data-i18n="hero.ctaContact">Contactar por email</a>
+            <button type="button" class="btn btn-primary email-trigger" data-i18n="hero.ctaContact">Contactar por email</button>
+            <a class="btn btn-whatsapp" href="https://wa.me/34652407090?text=Hola%20Rom%C3%A1n%2C%20he%20visto%20tu%20portfolio%20en%20romuchi.cat" target="_blank" rel="noopener noreferrer" data-wa-link>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.45 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.88 9.88 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span data-i18n="hero.ctaWhatsapp">WhatsApp</span>
+            </a>
             <a class="btn" href="#arquitectura" data-i18n="hero.ctaArch">Explorar diagrama AWS</a>
           </div>
         </div>
@@ -293,12 +299,7 @@
       <div class="grid-2">
         <article class="card cert-card cert-earned">
           <div class="cert-top">
-            <div class="cert-badge-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="6"></circle>
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
-              </svg>
-            </div>
+            <img class="cert-badge-img" src="assets/logos/aws-ccp.svg" alt="AWS Certified Cloud Practitioner badge" width="56" height="62" loading="lazy">
             <span class="status-pill status-active" data-i18n="certs.statusActive">Obtenida</span>
           </div>
           <h3>AWS Certified Cloud Practitioner</h3>
@@ -314,13 +315,7 @@
 
         <article class="card cert-card cert-upcoming">
           <div class="cert-top">
-            <div class="cert-badge-icon upcoming" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <circle cx="12" cy="12" r="6"></circle>
-                <circle cx="12" cy="12" r="2"></circle>
-              </svg>
-            </div>
+            <img class="cert-badge-img upcoming" src="assets/logos/aws-saa.svg" alt="AWS Certified Solutions Architect Associate badge" width="56" height="62" loading="lazy">
             <span class="status-pill status-next" data-i18n="certs.statusNext">Próximo objetivo</span>
           </div>
           <h3>AWS Certified Solutions Architect – Associate</h3>
@@ -379,10 +374,17 @@
       </div>
       <article class="card">
         <div class="card-header">
-          <h3 data-i18n="exp.role">Técnico IT en Prácticas</h3>
+          <div class="org-title-wrap">
+            <div class="org-logo-pill">
+              <img src="assets/logos/eserp.svg" alt="ESERP Business School" class="org-logo org-logo-wide" loading="lazy">
+            </div>
+            <div>
+              <h3 data-i18n="exp.role">Técnico IT en Prácticas</h3>
+              <p class="meta" style="margin: 2px 0 0;">ESERP Business School</p>
+            </div>
+          </div>
           <span class="meta" data-i18n="exp.dates">Octubre 2025 – Abril 2026 · 7 meses</span>
         </div>
-        <p class="meta">ESERP Business School</p>
         <ul>
           <li data-i18n="exp.li1">Soporte técnico presencial y remoto (helpdesk) a más de 200 usuarios.</li>
           <li data-i18n="exp.li2">Instalación, configuración y mantenimiento de equipos (PC, impresoras y periféricos).</li>
@@ -398,21 +400,31 @@
         <h2 class="section-title" data-i18n="edu.sectionTitle">Formación académica</h2>
       </div>
       <div class="grid-3">
-        <article class="card">
+        <article class="card edu-card">
+          <div class="org-logo-pill edu-logo-pill">
+            <img src="assets/logos/iticbcn.png" alt="Institut TIC de Barcelona" class="org-logo org-logo-wide" loading="lazy">
+          </div>
           <div class="card-header">
             <h3 data-i18n="edu.cloudTitle">Especialización en Cloud Computing</h3>
           </div>
           <p class="meta" data-i18n="edu.cloudMeta">Institut TIC de Barcelona · Septiembre 2026 – Actualidad</p>
         </article>
 
-        <article class="card">
+        <article class="card edu-card">
+          <div class="org-logo-pill edu-logo-pill">
+            <img src="assets/logos/iticbcn.png" alt="Institut TIC de Barcelona" class="org-logo org-logo-wide" loading="lazy">
+          </div>
           <div class="card-header">
             <h3 data-i18n="edu.asixTitle">CFGS Administración de Sistemas Informáticos en Red (ASIX)</h3>
           </div>
           <p class="meta">Institut TIC de Barcelona · 2024 – 2026</p>
         </article>
 
-        <article class="card">
+        <article class="card edu-card">
+          <div class="org-logo-pill edu-logo-pill">
+            <img src="assets/logos/viladomat.png" alt="Institut Viladomat" class="org-logo org-logo-square" loading="lazy">
+            <span class="org-logo-text">Institut Viladomat</span>
+          </div>
           <div class="card-header">
             <h3 data-i18n="edu.bachTitle">Bachillerato Tecnológico</h3>
           </div>
@@ -479,12 +491,34 @@
           <a href="mailto:romanmunozsoto@gmail.com">romanmunozsoto@gmail.com</a>.
         </p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:romanmunozsoto@gmail.com" data-i18n="contact.sendBtn">Enviar email</a>
+          <button type="button" class="btn btn-primary email-trigger" data-i18n="contact.sendBtn">Enviar email</button>
+          <a class="btn btn-whatsapp" href="https://wa.me/34652407090?text=Hola%20Rom%C3%A1n%2C%20he%20visto%20tu%20portfolio%20en%20romuchi.cat" target="_blank" rel="noopener noreferrer" data-wa-link>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.45 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.88 9.88 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+            <span data-i18n="contact.whatsappBtn">WhatsApp</span>
+          </a>
           <button type="button" class="btn" id="copy-email-btn" data-i18n="contact.copyBtn">Copiar email</button>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- Email Quick-Action Modal -->
+  <div class="modal-backdrop" id="email-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="email-modal-title">
+      <div class="modal-head">
+        <h3 id="email-modal-title" data-i18n="emailModal.title">Contactar por email</h3>
+        <button type="button" class="modal-close" id="email-modal-close" aria-label="Cerrar">&times;</button>
+      </div>
+      <p class="meta" data-i18n="emailModal.subtitle">Elige cómo prefieres enviarme un mensaje a romanmunozsoto@gmail.com:</p>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=romanmunozsoto@gmail.com&amp;su=Contacto%20desde%20romuchi.cat" target="_blank" rel="noopener noreferrer" data-i18n="emailModal.gmailBtn">Abrir en Gmail Web</a>
+        <a class="btn" href="mailto:romanmunozsoto@gmail.com?subject=Contacto%20desde%20romuchi.cat" data-i18n="emailModal.appBtn">Abrir app de correo</a>
+        <button type="button" class="btn" id="modal-copy-email-btn" data-i18n="contact.copyBtn">Copiar email</button>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
