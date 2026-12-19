@@ -115,7 +115,7 @@ aws cloudfront create-invalidation --distribution-id <TU_CLOUDFRONT_ID> --paths 
 - **v1.1 — Diagrama interactivo y contador de visitas:** Diagrama SVG interactivo de la arquitectura AWS en la propia web + backend serverless con AWS Lambda (Python 3.12 ARM64) + Function URL + Amazon DynamoDB (`1 RCU / 1 WCU`).
 - **v1.2 — Multi-idioma (ES / CA / EN), Certificaciones y Modo Oscuro:** Traducción completa al castellano, catalán e inglés, sección de certificaciones (AWS CCP y próximo objetivo SAA-C03), marco para foto de perfil, modo oscuro y paleta **Paper White / Ink Black / Cornflower Blue**.
 - **v1.3 — Open Source & Documentación:** Sanitización de variables/plantillas IAM, `.gitignore` estricto para proteger `.tfstate` y `.tfvars`, licencia MIT y `README.md` reproducible.
-- **v1.4 — Logos institucionales y contacto directo:** Logos oficiales de AWS Certifications, ESERP Business School, Institut TIC de Barcelona e Institut Viladomat en `site/assets/logos/`, menú rápido de contacto por email (Gmail Web + `mailto:` + copiar) y botón directo de WhatsApp.
+- **v1.4 — Logos institucionales y contacto directo:** Logos oficiales de AWS Certifications, ESERP Business School, Institut TIC de Barcelona e Institut Viladomat en `site/assets/logos/` y menú rápido de contacto por email (Gmail Web + `mailto:` + copiar).
 - **v1.5 — Navegación por pestañas, LinkedIn/GitHub y ajuste de contraste oscuro:** Reorganización en 5 pestañas principales (`Sobre mí`, `Proyectos`, `Trayectoria`, `Certificaciones`, `Infraestructura`), botones de LinkedIn y GitHub, y mejora de contraste de tarjetas y logos en modo oscuro.
 
 ---
