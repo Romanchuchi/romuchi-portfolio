@@ -1,0 +1,34 @@
+# Terraform local state, binaries, and plans (NEVER commit state or vars with personal data)
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+credentials.csv
+
+# Python / Lambda build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Página no encontrada | Román Muñoz Soto</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("romuchi-theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container not-found">
+    <div class="badge">Error 404</div>
+    <h1 id="not-found-title">Página no encontrada</h1>
+    <p class="lead" id="not-found-lead">La ruta que buscas no existe o se ha movido.</p>
+    <a class="btn btn-primary" id="not-found-cta" href="/">Volver al inicio</a>
+  </main>
+  <script>
+    (function () {
+      var lang = "es";
+      try {
+        var saved = localStorage.getItem("romuchi-lang");
+        if (saved === "en" || saved === "es" || saved === "ca") lang = saved;
+        else {
+          var nav = (navigator.language || "").toLowerCase();
+          if (nav.startsWith("ca")) lang = "ca";
+          else if (nav.startsWith("en")) lang = "en";
+        }
+      } catch (_) {}
+
+      var copy = {
+        ca: {
+          title: "404 — Pàgina no trobada | Román Muñoz Soto",
+          h1: "Pàgina no trobada",
+          lead: "La ruta que cerques no existeix o s'ha mogut.",
+          cta: "Tornar a l'inici"
+        },
+        en: {
+          title: "404 — Page not found | Román Muñoz Soto",
+          h1: "Page not found",
+          lead: "The route you are looking for does not exist or has been moved.",
+          cta: "Back to home"
+        }
+      };
+
+      if (copy[lang]) {
+        document.documentElement.lang = lang;
+        document.title = copy[lang].title;
+        document.getElementById("not-found-title").textContent = copy[lang].h1;
+        document.getElementById("not-found-lead").textContent = copy[lang].lead;
+        document.getElementById("not-found-cta").textContent = copy[lang].cta;
+      }
+    })();
+  </script>
+</body>
+</html>
