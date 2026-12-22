@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" role="img" aria-label="Cisco Networking Academy Python Essentials 1 Badge">
+  <defs>
+    <linearGradient id="py-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d274d"/>
+      <stop offset="100%" stop-color="#071830"/>
+    </linearGradient>
+    <linearGradient id="py-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <polygon points="60,4 114,34 114,98 60,128 6,98 6,34" fill="url(#py-grad)" stroke="url(#py-border)" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="60,12 106,38 106,94 60,120 14,94 14,38" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Cisco signal bars -->
+  <g stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round">
+    <line x1="42" y1="34" x2="42" y2="30"/>
+    <line x1="48" y1="34" x2="48" y2="27"/>
+    <line x1="54" y1="34" x2="54" y2="24"/>
+    <line x1="60" y1="34" x2="60" y2="22"/>
+    <line x1="66" y1="34" x2="66" y2="24"/>
+    <line x1="72" y1="34" x2="72" y2="27"/>
+    <line x1="78" y1="34" x2="78" y2="30"/>
+  </g>
+  <text x="60" y="49" text-anchor="middle" fill="#bae6fd" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.1">CISCO NETACAD</text>
+  <line x1="28" y1="56" x2="92" y2="56" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="60" y="72" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="11" font-weight="700">Python</text>
+  <text x="60" y="86" text-anchor="middle" fill="#ffd43b" font-family="Arial, sans-serif" font-size="10.5" font-weight="700">Essentials 1</text>
+  <rect x="24" y="96" width="72" height="14" rx="7" fill="#0369a1"/>
+  <text x="60" y="106" text-anchor="middle" fill="#f0f9ff" font-family="Arial, sans-serif" font-size="6.8" font-weight="700" letter-spacing="0.7">IN PROGRESS</text>
+</svg>

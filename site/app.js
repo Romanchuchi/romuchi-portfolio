@@ -49,6 +49,7 @@
       arch: {
         sectionTitle: "Arquitectura en vivo (AWS)",
         sectionSub: "Cómo funciona esta web paso a paso",
+        repoBtn: "Repo Terraform en GitHub",
         legendStatic: "Web estática (HTTPS / OAC)",
         legendApi: "Contador de visitas (/api/visits)",
         hint: "Haz clic en cualquier bloque para ver el detalle",
@@ -72,10 +73,17 @@
         ccpVerify: "Insignia / enlace de verificación Credly listo para vincular",
         saaMeta: "Amazon Web Services (AWS) · En preparación (SAA-C03)",
         saaDesc:
-          "Diseño de arquitecturas resilientes, seguras, de alto rendimiento y optimizadas en costes sobre AWS (VPC, EC2, S3, RDS, IAM y serverless)."
+          "Diseño de arquitecturas resilientes, seguras, de alto rendimiento y optimizadas en costes sobre AWS (VPC, EC2, S3, RDS, IAM y serverless).",
+        pyTitle: "Cisco Networking Academy — Fundamentos de Python 1",
+        pyMeta: "Cisco Networking Academy · En preparación",
+        pyDesc:
+          "Fundamentos de programación en Python aplicados a automatización, scripting de sistemas, estructuras de datos y resolución algorítmica de problemas."
+      },
+      betterLife: {
+        client: "Cliente"
       },
       projects: {
-        sectionTitle: "Proyecto destacado",
+        sectionTitle: "Proyectos",
         sectionSub: "Proyectos reales desplegados en la nube",
         viewDiagramBtn: "Ver diagrama de arquitectura",
         viewRepoBtn: "Ver código en GitHub",
@@ -90,7 +98,26 @@
         p1Li3:
           "<strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
-          "<strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets."
+          "<strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.",
+        p2Title: "Better Life — Infraestructura Docker en AWS EC2",
+        p2Meta: "ASIX · Docker Compose · Nginx + SSL",
+        p2Intro:
+          "Proyecto colaborativo en el que me encargué de diseñar, dockerizar y asegurar toda la infraestructura de despliegue sobre una instancia AWS EC2 con IP Elástica y dominio DuckDNS.",
+        p2Li1:
+          "<strong>Proxy Inverso y TLS:</strong> Contenedor <code>nginx:alpine</code> como única puerta de entrada (80/443), terminación SSL con <strong>Let's Encrypt (Certbot)</strong> y redirección forzosa a HTTPS.",
+        p2Li2:
+          "<strong>Segmentación de red:</strong> Dos redes Docker aisladas (<code>frontend_net</code> y <code>backend_net</code>) para que PostgreSQL y pgAdmin no queden expuestos al exterior.",
+        p2Li3:
+          "<strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>."
+      },
+      hobbies: {
+        sectionTitle: "Más allá del teclado",
+        runTitle: "Running y rutina semanal",
+        runDesc:
+          "Salir a correr es una parte importante de mi semana y mi rutina: me ayuda a despejar la mente, mantener la constancia y desconectar después de jornadas técnicas.",
+        freeTitle: "Amigos y videojuegos",
+        freeDesc:
+          "En mi tiempo libre disfruto saliendo con mis amigos y jugando a videojuegos que me reten, especialmente aquellos que requieren estrategia, reflejos y trabajo en equipo."
       },
       career: {
         sectionSub: "Experiencia profesional y formación académica"
@@ -193,6 +220,7 @@
       arch: {
         sectionTitle: "Arquitectura en viu (AWS)",
         sectionSub: "Com funciona aquesta web pas a pas",
+        repoBtn: "Repo Terraform a GitHub",
         legendStatic: "Web estàtica (HTTPS / OAC)",
         legendApi: "Comptador de visites (/api/visits)",
         hint: "Fes clic a qualsevol bloc per veure'n el detall",
@@ -216,10 +244,17 @@
         ccpVerify: "Insígnia / enllaç de verificació Credly llest per vincular",
         saaMeta: "Amazon Web Services (AWS) · En preparació (SAA-C03)",
         saaDesc:
-          "Disseny d'arquitectures resilients, segures, d'alt rendiment i optimitzades en costos sobre AWS (VPC, EC2, S3, RDS, IAM i serverless)."
+          "Disseny d'arquitectures resilients, segures, d'alt rendiment i optimitzades en costos sobre AWS (VPC, EC2, S3, RDS, IAM i serverless).",
+        pyTitle: "Cisco Networking Academy — Fonaments de Python 1",
+        pyMeta: "Cisco Networking Academy · En preparació",
+        pyDesc:
+          "Fonaments de programació en Python aplicats a automatització, scripting de sistemes, estructures de dades i resolució algorísmica de problemes."
+      },
+      betterLife: {
+        client: "Client"
       },
       projects: {
-        sectionTitle: "Projecte destacat",
+        sectionTitle: "Projectes",
         sectionSub: "Projectes reals desplegats al núvol",
         viewDiagramBtn: "Veure diagrama d'arquitectura",
         viewRepoBtn: "Veure codi a GitHub",
@@ -234,7 +269,26 @@
         p1Li3:
           "<strong>Comptador de visites serverless:</strong> Endpoint <code>/api/visits</code> enrutat per CloudFront cap a AWS Lambda (Python 3.12 ARM64) i Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
-          "<strong>TLS, DNS i FinOps:</strong> Certificat ACM a <code>us-east-1</code>, validació DNS a Route 53 i pressupost mensual d'1,00 USD a AWS Budgets."
+          "<strong>TLS, DNS i FinOps:</strong> Certificat ACM a <code>us-east-1</code>, validació DNS a Route 53 i pressupost mensual d'1,00 USD a AWS Budgets.",
+        p2Title: "Better Life — Infraestructura Docker a AWS EC2",
+        p2Meta: "ASIX · Docker Compose · Nginx + SSL",
+        p2Intro:
+          "Projecte col·laboratiu on em vaig encarregar de dissenyar, dockeritzar i assegurar tota la infraestructura de desplegament sobre una instància AWS EC2 amb IP Elàstica i domini DuckDNS.",
+        p2Li1:
+          "<strong>Proxy Invers i TLS:</strong> Contenidor <code>nginx:alpine</code> com a única porta d'entrada (80/443), terminació SSL amb <strong>Let's Encrypt (Certbot)</strong> i redirecció forçosa a HTTPS.",
+        p2Li2:
+          "<strong>Segmentació de xarxa:</strong> Dues xarxes Docker aïllades (<code>frontend_net</code> i <code>backend_net</code>) perquè PostgreSQL i pgAdmin no quedin exposats a l'exterior.",
+        p2Li3:
+          "<strong>Pila de microserveis:</strong> Frontend estàtic en Nginx, backend en <strong>Django + Gunicorn</strong> amb exportació d'estàtics (<code>collectstatic</code>) i persistència a <strong>PostgreSQL 15</strong>."
+      },
+      hobbies: {
+        sectionTitle: "Més enllà del teclat",
+        runTitle: "Running i rutina setmanal",
+        runDesc:
+          "Sortir a córrer és una part important de la meva setmana i rutina: m'ajuda a aclarir la ment, mantenir la constància i desconnectar després de jornades tècniques.",
+        freeTitle: "Amics i videojocs",
+        freeDesc:
+          "En el meu temps lliure gaudeixo sortint amb els meus amics i jugant a videojocs que em suposin un repte, especialment aquells que requereixen estratègia, reflexos i treball en equip."
       },
       career: {
         sectionSub: "Experiència professional i formació acadèmica"
@@ -337,6 +391,7 @@
       arch: {
         sectionTitle: "Live Architecture (AWS)",
         sectionSub: "How this website works step by step",
+        repoBtn: "Terraform Repo on GitHub",
         legendStatic: "Static site (HTTPS / OAC)",
         legendApi: "Visitor counter (/api/visits)",
         hint: "Click any block to inspect details",
@@ -360,10 +415,17 @@
         ccpVerify: "Credly verification badge / link ready to attach",
         saaMeta: "Amazon Web Services (AWS) · In progress (SAA-C03)",
         saaDesc:
-          "Designing resilient, secure, high-performing, and cost-optimized architectures on AWS (VPC, EC2, S3, RDS, IAM, and serverless)."
+          "Designing resilient, secure, high-performing, and cost-optimized architectures on AWS (VPC, EC2, S3, RDS, IAM, and serverless).",
+        pyTitle: "Cisco Networking Academy — Python Essentials 1",
+        pyMeta: "Cisco Networking Academy · In progress",
+        pyDesc:
+          "Foundational Python programming skills applied to automation, systems scripting, data structures, and algorithmic problem-solving."
+      },
+      betterLife: {
+        client: "Client"
       },
       projects: {
-        sectionTitle: "Featured Project",
+        sectionTitle: "Projects",
         sectionSub: "Real cloud deployments",
         viewDiagramBtn: "View architecture diagram",
         viewRepoBtn: "View code on GitHub",
@@ -378,7 +440,26 @@
         p1Li3:
           "<strong>Serverless visitor counter:</strong> <code>/api/visits</code> endpoint routed through CloudFront to AWS Lambda (Python 3.12 ARM64) and Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).",
         p1Li4:
-          "<strong>TLS, DNS & FinOps:</strong> ACM certificate in <code>us-east-1</code>, Route 53 DNS validation, and a $1.00 USD monthly alert in AWS Budgets."
+          "<strong>TLS, DNS & FinOps:</strong> ACM certificate in <code>us-east-1</code>, Route 53 DNS validation, and a $1.00 USD monthly alert in AWS Budgets.",
+        p2Title: "Better Life — Docker Infrastructure on AWS EC2",
+        p2Meta: "ASIX · Docker Compose · Nginx + SSL",
+        p2Intro:
+          "Collaborative project where I designed, containerized, and secured the full deployment infrastructure on an AWS EC2 instance with an Elastic IP and DuckDNS domain.",
+        p2Li1:
+          "<strong>Reverse Proxy & TLS:</strong> <code>nginx:alpine</code> container as the sole entry point (80/443), SSL termination via <strong>Let's Encrypt (Certbot)</strong>, and forced HTTPS redirect.",
+        p2Li2:
+          "<strong>Network segmentation:</strong> Two isolated Docker networks (<code>frontend_net</code> and <code>backend_net</code>) keeping PostgreSQL and pgAdmin unexposed to the public internet.",
+        p2Li3:
+          "<strong>Microservices stack:</strong> Static Nginx frontend, <strong>Django + Gunicorn</strong> backend with static export (<code>collectstatic</code>), and persistent <strong>PostgreSQL 15</strong>."
+      },
+      hobbies: {
+        sectionTitle: "Beyond the keyboard",
+        runTitle: "Running & weekly routine",
+        runDesc:
+          "Going for runs is an important part of my week and routine—it helps me clear my head, stay consistent, and recharge after technical work.",
+        freeTitle: "Friends & video games",
+        freeDesc:
+          "In my free time I enjoy hanging out with friends and playing challenging video games, especially ones that reward strategy, reflexes, and teamwork."
       },
       career: {
         sectionSub: "Work experience and academic background"
@@ -808,47 +889,42 @@
     }
   }
 
-  const VALID_TABS = ["sobre-mi", "proyectos", "trayectoria", "certificaciones", "infraestructura"];
-
-  function switchTab(tabId, updateHash = true) {
-    const target = VALID_TABS.includes(tabId) ? tabId : "sobre-mi";
-
-    document.querySelectorAll("[data-tab-panel]").forEach((panel) => {
-      const isMatch = panel.dataset.tabPanel === target;
-      panel.hidden = !isMatch;
-      panel.classList.toggle("active", isMatch);
+  function setActiveSectionLink(sectionId) {
+    document.querySelectorAll("[data-section-link]").forEach((el) => {
+      el.classList.toggle("active", el.dataset.sectionLink === sectionId);
     });
+  }
 
-    document.querySelectorAll(".nav-tab, .mobile-tab").forEach((btn) => {
-      const isMatch = btn.dataset.tabTarget === target;
-      btn.classList.toggle("active", isMatch);
-      if (btn.getAttribute("role") === "tab") {
-        btn.setAttribute("aria-selected", String(isMatch));
-      }
-    });
+  function initScrollSpy() {
+    const sections = document.querySelectorAll(".main-section[id]");
+    if (!sections.length) return;
 
-    const mobileNav = document.getElementById("mobile-nav");
-    const menuToggle = document.getElementById("menu-toggle");
-    if (mobileNav && menuToggle) {
-      mobileNav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-    }
-
-    if (updateHash) {
-      try {
-        history.replaceState(null, "", `#${target}`);
-      } catch (_) {
-        // Ignore history restrictions
-      }
-      window.scrollTo({ top: 0, behavior: "smooth" });
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((e) => e.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+          if (visible.length > 0) {
+            setActiveSectionLink(visible[0].target.id);
+          }
+        },
+        { rootMargin: "-20% 0px -60% 0px", threshold: [0.05, 0.25, 0.5] }
+      );
+      sections.forEach((sec) => observer.observe(sec));
     }
   }
 
   function initControls() {
-    document.querySelectorAll("[data-tab-target]").forEach((el) => {
-      el.addEventListener("click", (e) => {
-        if (el.tagName === "A") e.preventDefault();
-        switchTab(el.dataset.tabTarget, true);
+    document.querySelectorAll("[data-section-link]").forEach((link) => {
+      link.addEventListener("click", () => {
+        setActiveSectionLink(link.dataset.sectionLink);
+        const mobileNav = document.getElementById("mobile-nav");
+        const menuToggle = document.getElementById("menu-toggle");
+        if (mobileNav && menuToggle) {
+          mobileNav.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        }
       });
     });
 
@@ -938,8 +1014,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initControls();
-    const initialHash = (window.location.hash || "").replace("#", "");
-    switchTab(VALID_TABS.includes(initialHash) ? initialHash : "sobre-mi", false);
+    initScrollSpy();
     applyLanguage(detectInitialLang());
     selectArchNode("cloudfront");
     initVisitorCounter();

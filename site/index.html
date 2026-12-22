@@ -8,6 +8,7 @@
   <meta property="og:title" content="Román Muñoz Soto — Sistemas, Redes & Cloud AWS">
   <meta property="og:description" content="Técnico de Sistemas e Infraestructura IT (ASIX) y AWS Certified Cloud Practitioner en Barcelona.">
   <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/romuchi-logo.svg">
   <script>
     (function () {
       try {
@@ -18,20 +19,23 @@
       } catch (_) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261219c">
+  <link rel="stylesheet" href="styles.css?v=20261222a">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="#sobre-mi" data-tab-target="sobre-mi">romuchi<span>.cat</span></a>
+      <a class="brand" href="#sobre-mi">
+        <img src="assets/logos/romuchi-logo.svg" alt="" width="22" height="22" class="brand-icon" aria-hidden="true">
+        <span>romuchi<span class="brand-dot">.cat</span></span>
+      </a>
 
       <div class="nav-right">
-        <nav class="nav-tabs" role="tablist" aria-label="Navegación principal">
-          <button type="button" class="nav-tab active" role="tab" aria-selected="true" data-tab-target="sobre-mi" data-i18n="nav.about">Sobre mí</button>
-          <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab-target="proyectos" data-i18n="nav.projects">Proyectos</button>
-          <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab-target="trayectoria" data-i18n="nav.career">Trayectoria</button>
-          <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab-target="certificaciones" data-i18n="nav.certs">Certificaciones</button>
-          <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab-target="infraestructura" data-i18n="nav.infra">Infraestructura</button>
+        <nav class="nav-tabs" aria-label="Navegación principal">
+          <a class="nav-tab active" href="#sobre-mi" data-section-link="sobre-mi" data-i18n="nav.about">Sobre mí</a>
+          <a class="nav-tab" href="#proyectos" data-section-link="proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a class="nav-tab" href="#trayectoria" data-section-link="trayectoria" data-i18n="nav.career">Trayectoria</a>
+          <a class="nav-tab" href="#certificaciones" data-section-link="certificaciones" data-i18n="nav.certs">Certificaciones</a>
+          <a class="nav-tab" href="#infraestructura" data-section-link="infraestructura" data-i18n="nav.infra">Infraestructura</a>
         </nav>
 
         <div class="header-controls">
@@ -63,92 +67,77 @@
     </div>
 
     <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil">
-      <button type="button" class="mobile-tab active" data-tab-target="sobre-mi" data-i18n="nav.about">Sobre mí</button>
-      <button type="button" class="mobile-tab" data-tab-target="proyectos" data-i18n="nav.projects">Proyectos</button>
-      <button type="button" class="mobile-tab" data-tab-target="trayectoria" data-i18n="nav.career">Trayectoria</button>
-      <button type="button" class="mobile-tab" data-tab-target="certificaciones" data-i18n="nav.certs">Certificaciones</button>
-      <button type="button" class="mobile-tab" data-tab-target="infraestructura" data-i18n="nav.infra">Infraestructura</button>
+      <a class="mobile-tab active" href="#sobre-mi" data-section-link="sobre-mi" data-i18n="nav.about">Sobre mí</a>
+      <a class="mobile-tab" href="#proyectos" data-section-link="proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a class="mobile-tab" href="#trayectoria" data-section-link="trayectoria" data-i18n="nav.career">Trayectoria</a>
+      <a class="mobile-tab" href="#certificaciones" data-section-link="certificaciones" data-i18n="nav.certs">Certificaciones</a>
+      <a class="mobile-tab" href="#infraestructura" data-section-link="infraestructura" data-i18n="nav.infra">Infraestructura</a>
     </nav>
   </header>
 
   <main class="container">
-    <!-- TAB 1: SOBRE MÍ -->
-    <div class="tab-panel active" id="panel-sobre-mi" data-tab-panel="sobre-mi" role="tabpanel">
-      <section class="hero" style="border-top: none;">
-        <div class="hero-top">
-          <div class="badge">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">AWS Certified Cloud Practitioner · Barcelona</span>
-          </div>
+    <!-- SECCIÓN 1: SOBRE MÍ -->
+    <section id="sobre-mi" class="main-section hero" style="border-top: none;">
+      <div class="hero-top">
+        <div class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">AWS Certified Cloud Practitioner · Barcelona</span>
+        </div>
+      </div>
 
-          <div class="visitor-pill" id="visitor-pill" title="DynamoDB + Lambda">
-            <span class="visitor-dot" id="visitor-dot" aria-hidden="true"></span>
-            <span data-i18n="visitor.label">Visitas</span>:
-            <strong id="visitor-count">—</strong>
+      <div class="hero-grid">
+        <div class="hero-main">
+          <h1>Román Muñoz Soto</h1>
+          <p class="subtitle" data-i18n="hero.subtitle">Técnico de Sistemas e Infraestructura IT · Cloud Computing</p>
+          <p class="lead" data-i18n="hero.lead">
+            Técnico en Administración de Sistemas Informáticos en Red (ASIX) con sólida base en administración de sistemas,
+            redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing.
+            Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando
+            infraestructura Windows y Linux.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary email-trigger" data-i18n="hero.ctaContact">Contactar por email</button>
+            <a class="btn btn-linkedin" href="https://www.linkedin.com/in/rom%C3%A1n-mu%C3%B1oz-soto-19219032a" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="btn btn-github" href="https://github.com/Romanchuchi" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a class="btn" href="#infraestructura" data-i18n="hero.ctaArch">Explorar diagrama AWS</a>
           </div>
         </div>
 
-        <div class="hero-grid">
-          <div class="hero-main">
-            <h1>Román Muñoz Soto</h1>
-            <p class="subtitle" data-i18n="hero.subtitle">Técnico de Sistemas e Infraestructura IT · Cloud Computing</p>
-            <p class="lead" data-i18n="hero.lead">
-              Técnico en Administración de Sistemas Informáticos en Red (ASIX) con sólida base en administración de sistemas,
-              redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing.
-              Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando
-              infraestructura Windows y Linux.
-            </p>
-
-            <div class="hero-actions">
-              <button type="button" class="btn btn-primary email-trigger" data-i18n="hero.ctaContact">Contactar por email</button>
-              <a class="btn btn-linkedin" href="https://www.linkedin.com/in/rom%C3%A1n-mu%C3%B1oz-soto-19219032a" target="_blank" rel="noopener noreferrer">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-                <span>LinkedIn</span>
-              </a>
-              <a class="btn btn-github" href="https://github.com/Romanchuchi" target="_blank" rel="noopener noreferrer">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-                </svg>
-                <span>GitHub</span>
-              </a>
-              <button type="button" class="btn" data-tab-target="infraestructura" data-i18n="hero.ctaArch">Explorar diagrama AWS</button>
-            </div>
+        <aside class="avatar-card" aria-label="Logo e imagen de perfil">
+          <div class="avatar-frame">
+            <img src="assets/logos/romuchi-logo.svg" alt="Román Muñoz Soto — romuchi.cat" class="avatar-logo-img">
           </div>
+        </aside>
+      </div>
 
-          <aside class="avatar-card" aria-label="Marco de foto de perfil">
-            <div class="avatar-frame">
-              <div class="avatar-placeholder">
-                <span class="avatar-monogram" aria-hidden="true">RMS</span>
-                <svg class="avatar-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                  <circle cx="12" cy="13" r="4"></circle>
-                </svg>
-                <span class="avatar-hint" data-i18n="hero.avatarHint">Espacio para foto de perfil</span>
-              </div>
-            </div>
-          </aside>
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-value" data-i18n="metrics.expValue">7 meses</span>
+          <span class="metric-label" data-i18n="metrics.expLabel">Soporte IT corporativo (200+ usuarios)</span>
         </div>
-
-        <div class="hero-metrics">
-          <div class="metric-card">
-            <span class="metric-value" data-i18n="metrics.expValue">7 meses</span>
-            <span class="metric-label" data-i18n="metrics.expLabel">Soporte IT corporativo (200+ usuarios)</span>
-          </div>
-          <div class="metric-card">
-            <span class="metric-value">AWS CCP</span>
-            <span class="metric-label" data-i18n="metrics.certLabel">Objetivo siguiente: Solutions Architect</span>
-          </div>
-          <div class="metric-card">
-            <span class="metric-value" data-i18n="metrics.costValue">~$0 / mes</span>
-            <span class="metric-label" data-i18n="metrics.costLabel">Portfolio serverless con Terraform</span>
-          </div>
+        <div class="metric-card">
+          <span class="metric-value">AWS CCP</span>
+          <span class="metric-label" data-i18n="metrics.certLabel">Objetivo siguiente: Solutions Architect</span>
         </div>
-      </section>
+        <div class="metric-card">
+          <span class="metric-value" data-i18n="metrics.costValue">~$0 / mes</span>
+          <span class="metric-label" data-i18n="metrics.costLabel">Portfolio serverless con Terraform</span>
+        </div>
+      </div>
 
       <!-- Subsección: Habilidades técnicas -->
-      <section class="subsection">
+      <div class="subsection">
         <div class="section-head">
           <h2 class="section-title" data-i18n="skills.sectionTitle">Habilidades técnicas</h2>
         </div>
@@ -183,10 +172,50 @@
             <p data-i18n="skills.ops">Ticketing, soporte presencial y remoto e ITIL (nivel básico).</p>
           </div>
         </div>
-      </section>
+      </div>
+
+      <!-- Subsección: Fuera del teclado / Hobbies -->
+      <div class="subsection">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="hobbies.sectionTitle">Más allá del teclado</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card hobby-card">
+            <div class="hobby-head">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 4v6l3.5 3.5"></path>
+                  <circle cx="12" cy="12" r="9"></circle>
+                </svg>
+              </span>
+              <h3 data-i18n="hobbies.runTitle">Running y rutina semanal</h3>
+            </div>
+            <p data-i18n="hobbies.runDesc">
+              Salir a correr es una parte importante de mi semana y mi rutina: me ayuda a despejar la mente,
+              mantener la constancia y desconectar después de jornadas técnicas.
+            </p>
+          </div>
+
+          <div class="card hobby-card">
+            <div class="hobby-head">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                  <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"></path>
+                </svg>
+              </span>
+              <h3 data-i18n="hobbies.freeTitle">Amigos y videojuegos</h3>
+            </div>
+            <p data-i18n="hobbies.freeDesc">
+              En mi tiempo libre disfruto saliendo con mis amigos y jugando a videojuegos que me reten,
+              especialmente aquellos que requieren estrategia, reflejos y trabajo en equipo.
+            </p>
+          </div>
+        </div>
+      </div>
 
       <!-- Subsección: Idiomas -->
-      <section class="subsection">
+      <div class="subsection">
         <div class="section-head">
           <h2 class="section-title" data-i18n="langs.sectionTitle">Idiomas</h2>
         </div>
@@ -195,10 +224,10 @@
           <div class="lang-pill"><strong data-i18n="langs.caName">Catalán</strong> <span data-i18n="langs.native">· Nativo</span></div>
           <div class="lang-pill"><strong data-i18n="langs.enName">Inglés</strong> <span>· B2</span></div>
         </div>
-      </section>
+      </div>
 
       <!-- Subsección: Contacto -->
-      <section class="subsection">
+      <div class="subsection">
         <div class="section-head">
           <h2 class="section-title" data-i18n="contact.sectionTitle">Contacto</h2>
         </div>
@@ -224,88 +253,185 @@
             <button type="button" class="btn" id="copy-email-btn" data-i18n="contact.copyBtn">Copiar email</button>
           </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
-    <!-- TAB 2: PROYECTOS -->
-    <div class="tab-panel" id="panel-proyectos" data-tab-panel="proyectos" role="tabpanel" hidden>
-      <section style="border-top: none;">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="projects.sectionTitle">Proyecto destacado</h2>
-          <p class="section-subtitle" data-i18n="projects.sectionSub">Proyectos reales desplegados en la nube</p>
-        </div>
-        <article class="card">
-          <div class="card-header">
-            <h3 data-i18n="projects.p1Title">Portfolio estático serverless + contador en AWS (esta web)</h3>
-            <span class="meta" data-i18n="projects.p1Meta">IaC · Always Free / Coste mínimo</span>
-          </div>
-          <p data-i18n="projects.p1Intro">
-            Infraestructura diseñada para operar prácticamente a coste cero utilizando la capa gratuita de AWS y desplegada
-            mediante Infrastructure as Code con Terraform.
-          </p>
-          <ul>
-            <li data-i18n-html="projects.p1Li1">
-              <strong>Almacenamiento privado:</strong> Amazon S3 en <code>eu-north-1</code> (Estocolmo) con bloqueo total de acceso público y cifrado SSE-S3.
-            </li>
-            <li data-i18n-html="projects.p1Li2">
-              <strong>Distribución y seguridad:</strong> Amazon CloudFront (<code>PriceClass_100</code>) conectado a S3 mediante Origin Access Control (OAC) y redirección obligatoria a HTTPS.
-            </li>
-            <li data-i18n-html="projects.p1Li3">
-              <strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).
-            </li>
-            <li data-i18n-html="projects.p1Li4">
-              <strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.
-            </li>
-          </ul>
-          <div class="tags">
-            <span class="tag">AWS S3</span>
-            <span class="tag">CloudFront + OAC</span>
-            <span class="tag">AWS Lambda</span>
-            <span class="tag">DynamoDB</span>
-            <span class="tag">ACM</span>
-            <span class="tag">Route 53</span>
-            <span class="tag">Terraform</span>
-            <span class="tag">AWS Budgets</span>
-          </div>
-          <div class="card-footer-actions">
-            <button type="button" class="btn" data-tab-target="infraestructura" data-i18n="projects.viewDiagramBtn">Ver diagrama de arquitectura</button>
-            <a class="btn btn-github" href="https://github.com/Romanchuchi/romuchi-portfolio" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
-          </div>
-        </article>
-      </section>
-    </div>
+    <!-- SECCIÓN 2: PROYECTOS -->
+    <section id="proyectos" class="main-section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="projects.sectionTitle">Proyectos</h2>
+        <p class="section-subtitle" data-i18n="projects.sectionSub">Proyectos reales desplegados en la nube</p>
+      </div>
 
-    <!-- TAB 3: TRAYECTORIA (Experiencia + Formación) -->
-    <div class="tab-panel" id="panel-trayectoria" data-tab-panel="trayectoria" role="tabpanel" hidden>
-      <section style="border-top: none;">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="exp.sectionTitle">Experiencia laboral</h2>
-          <p class="section-subtitle" data-i18n="career.sectionSub">Experiencia profesional y formación académica</p>
+      <article class="card">
+        <div class="card-header">
+          <h3 data-i18n="projects.p1Title">Portfolio estático serverless + contador en AWS (esta web)</h3>
+          <span class="meta" data-i18n="projects.p1Meta">IaC · Always Free / Coste mínimo</span>
         </div>
-        <article class="card">
-          <div class="card-header">
-            <div class="org-title-wrap">
-              <div class="org-logo-pill">
-                <img src="assets/logos/eserp.svg" alt="ESERP Business School" class="org-logo org-logo-wide" loading="lazy">
-              </div>
-              <div>
-                <h3 data-i18n="exp.role">Técnico IT en Prácticas</h3>
-                <p class="meta" style="margin: 2px 0 0;">ESERP Business School</p>
-              </div>
+        <p data-i18n="projects.p1Intro">
+          Infraestructura diseñada para operar prácticamente a coste cero utilizando la capa gratuita de AWS y desplegada
+          mediante Infrastructure as Code con Terraform.
+        </p>
+        <ul>
+          <li data-i18n-html="projects.p1Li1">
+            <strong>Almacenamiento privado:</strong> Amazon S3 en <code>eu-north-1</code> (Estocolmo) con bloqueo total de acceso público y cifrado SSE-S3.
+          </li>
+          <li data-i18n-html="projects.p1Li2">
+            <strong>Distribución y seguridad:</strong> Amazon CloudFront (<code>PriceClass_100</code>) conectado a S3 mediante Origin Access Control (OAC) y redirección obligatoria a HTTPS.
+          </li>
+          <li data-i18n-html="projects.p1Li3">
+            <strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).
+          </li>
+          <li data-i18n-html="projects.p1Li4">
+            <strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.
+          </li>
+        </ul>
+        <div class="tags">
+          <span class="tag">AWS S3</span>
+          <span class="tag">CloudFront + OAC</span>
+          <span class="tag">AWS Lambda</span>
+          <span class="tag">DynamoDB</span>
+          <span class="tag">ACM</span>
+          <span class="tag">Route 53</span>
+          <span class="tag">Terraform</span>
+          <span class="tag">AWS Budgets</span>
+        </div>
+        <div class="card-footer-actions">
+          <a class="btn" href="#infraestructura" data-i18n="projects.viewDiagramBtn">Ver diagrama de arquitectura</a>
+          <a class="btn btn-github" href="https://github.com/Romanchuchi/romuchi-portfolio" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h3 data-i18n="projects.p2Title">Better Life — Infraestructura Docker en AWS EC2</h3>
+          <span class="meta" data-i18n="projects.p2Meta">ASIX · Docker Compose · Nginx + SSL</span>
+        </div>
+        <p data-i18n="projects.p2Intro">
+          Proyecto colaborativo en el que me encargué de diseñar, dockerizar y asegurar toda la infraestructura de despliegue sobre una instancia AWS EC2 con IP Elástica y dominio DuckDNS.
+        </p>
+
+        <div class="mini-arch-wrap">
+          <svg class="mini-arch-svg" viewBox="0 0 760 190" role="img" aria-label="Esquema de arquitectura de Better Life">
+            <defs>
+              <marker id="bl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <path class="flow-static" d="M 118 95 L 154 95" marker-end="url(#bl-arrow)" />
+            <path class="flow-static" d="M 326 78 L 372 46" marker-end="url(#bl-arrow)" />
+            <path class="flow-static" d="M 326 112 L 372 138" marker-end="url(#bl-arrow)" />
+            <path class="flow-static" d="M 526 138 L 568 138" marker-end="url(#bl-arrow)" />
+            <path class="flow-static" d="M 656 102 L 656 76" marker-end="url(#bl-arrow)" />
+
+            <!-- Client -->
+            <g class="mini-node">
+              <rect x="10" y="62" width="108" height="66" rx="8" />
+              <text class="mini-tag" x="20" y="80">DUCKDNS</text>
+              <text class="mini-title" x="20" y="99" data-svg-i18n="betterLife.client">Cliente</text>
+              <text class="mini-sub" x="20" y="115">HTTPS (443)</text>
+            </g>
+
+            <!-- Proxy -->
+            <g class="mini-node highlight">
+              <rect x="156" y="54" width="170" height="82" rx="8" />
+              <text class="mini-tag" x="166" y="72">LET'S ENCRYPT · SSL</text>
+              <text class="mini-title" x="166" y="92">Nginx Proxy</text>
+              <text class="mini-sub" x="166" y="108">/ → Frontend</text>
+              <text class="mini-sub" x="166" y="122">/api/ /admin/ → API</text>
+            </g>
+
+            <!-- Frontend -->
+            <g class="mini-node">
+              <rect x="374" y="14" width="152" height="62" rx="8" />
+              <text class="mini-tag" x="384" y="31">frontend_net</text>
+              <text class="mini-title" x="384" y="49">Frontend Web</text>
+              <text class="mini-sub" x="384" y="64">nginx:alpine</text>
+            </g>
+
+            <!-- Backend API -->
+            <g class="mini-node">
+              <rect x="374" y="104" width="152" height="68" rx="8" />
+              <text class="mini-tag" x="384" y="121">frontend + backend</text>
+              <text class="mini-title" x="384" y="140">Django API</text>
+              <text class="mini-sub" x="384" y="156">Gunicorn · /static</text>
+            </g>
+
+            <!-- PostgreSQL -->
+            <g class="mini-node">
+              <rect x="570" y="104" width="176" height="68" rx="8" />
+              <text class="mini-tag" x="580" y="121">backend_net (aislada)</text>
+              <text class="mini-title" x="580" y="140">PostgreSQL 15</text>
+              <text class="mini-sub" x="580" y="156">Volumen persistente</text>
+            </g>
+
+            <!-- pgAdmin -->
+            <g class="mini-node">
+              <rect x="570" y="14" width="176" height="60" rx="8" />
+              <text class="mini-tag" x="580" y="31">ADMIN (8080)</text>
+              <text class="mini-title" x="580" y="49">pgAdmin 4</text>
+              <text class="mini-sub" x="580" y="63">Gestión BD</text>
+            </g>
+          </svg>
+        </div>
+
+        <ul>
+          <li data-i18n-html="projects.p2Li1">
+            <strong>Proxy Inverso y TLS:</strong> Contenedor <code>nginx:alpine</code> como única puerta de entrada (80/443), terminación SSL con <strong>Let's Encrypt (Certbot)</strong> y redirección forzosa a HTTPS.
+          </li>
+          <li data-i18n-html="projects.p2Li2">
+            <strong>Segmentación de red:</strong> Dos redes Docker aisladas (<code>frontend_net</code> y <code>backend_net</code>) para que PostgreSQL y pgAdmin no queden expuestos al exterior.
+          </li>
+          <li data-i18n-html="projects.p2Li3">
+            <strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>.
+          </li>
+        </ul>
+        <div class="tags">
+          <span class="tag">AWS EC2</span>
+          <span class="tag">Docker Compose</span>
+          <span class="tag">Nginx Reverse Proxy</span>
+          <span class="tag">Let's Encrypt</span>
+          <span class="tag">Django</span>
+          <span class="tag">PostgreSQL 15</span>
+          <span class="tag">DuckDNS</span>
+        </div>
+        <div class="card-footer-actions">
+          <a class="btn btn-github" href="https://github.com/Romanchuchi/Better-Life-Infraestructure" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 3: TRAYECTORIA (Experiencia + Formación) -->
+    <section id="trayectoria" class="main-section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="exp.sectionTitle">Experiencia laboral</h2>
+        <p class="section-subtitle" data-i18n="career.sectionSub">Experiencia profesional y formación académica</p>
+      </div>
+      <article class="card">
+        <div class="card-header">
+          <div class="org-title-wrap">
+            <div class="org-logo-pill">
+              <img src="assets/logos/eserp.svg" alt="ESERP Business School" class="org-logo org-logo-wide" loading="lazy">
             </div>
-            <span class="meta" data-i18n="exp.dates">Octubre 2025 – Abril 2026 · 7 meses</span>
+            <div>
+              <h3 data-i18n="exp.role">Técnico IT en Prácticas</h3>
+              <p class="meta" style="margin: 2px 0 0;">ESERP Business School</p>
+            </div>
           </div>
-          <ul>
-            <li data-i18n="exp.li1">Soporte técnico presencial y remoto (helpdesk) a más de 200 usuarios.</li>
-            <li data-i18n="exp.li2">Instalación, configuración y mantenimiento de equipos (PC, impresoras y periféricos).</li>
-            <li data-i18n="exp.li3">Administración de usuarios y políticas de grupo (GPO) en Active Directory.</li>
-            <li data-i18n="exp.li4">Gestión de incidencias mediante sistema de ticketing (priorización y resolución).</li>
-            <li data-i18n="exp.li5">Apoyo en la administración de servidores Windows Server.</li>
-          </ul>
-        </article>
-      </section>
+          <span class="meta" data-i18n="exp.dates">Octubre 2025 – Abril 2026 · 7 meses</span>
+        </div>
+        <ul>
+          <li data-i18n="exp.li1">Soporte técnico presencial y remoto (helpdesk) a más de 200 usuarios.</li>
+          <li data-i18n="exp.li2">Instalación, configuración y mantenimiento de equipos (PC, impresoras y periféricos).</li>
+          <li data-i18n="exp.li3">Administración de usuarios y políticas de grupo (GPO) en Active Directory.</li>
+          <li data-i18n="exp.li4">Gestión de incidencias mediante sistema de ticketing (priorización y resolución).</li>
+          <li data-i18n="exp.li5">Apoyo en la administración de servidores Windows Server.</li>
+        </ul>
+      </article>
 
-      <section class="subsection">
+      <div class="subsection">
         <div class="section-head">
           <h2 class="section-title" data-i18n="edu.sectionTitle">Formación académica</h2>
         </div>
@@ -341,199 +467,225 @@
             <p class="meta">Institut Viladomat · 2022 – 2024</p>
           </article>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
-    <!-- TAB 4: CERTIFICACIONES -->
-    <div class="tab-panel" id="panel-certificaciones" data-tab-panel="certificaciones" role="tabpanel" hidden>
-      <section style="border-top: none;">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="certs.sectionTitle">Certificaciones</h2>
-          <p class="section-subtitle" data-i18n="certs.sectionSub">Acreditaciones oficiales y próximos objetivos</p>
-        </div>
+    <!-- SECCIÓN 4: CERTIFICACIONES -->
+    <section id="certificaciones" class="main-section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="certs.sectionTitle">Certificaciones</h2>
+        <p class="section-subtitle" data-i18n="certs.sectionSub">Acreditaciones oficiales y próximos objetivos</p>
+      </div>
 
-        <div class="grid-2">
-          <article class="card cert-card cert-earned">
-            <div class="cert-top">
-              <img class="cert-badge-img" src="assets/logos/aws-ccp.svg" alt="AWS Certified Cloud Practitioner badge" width="56" height="62" loading="lazy">
-              <span class="status-pill status-active" data-i18n="certs.statusActive">Obtenida</span>
-            </div>
-            <h3>AWS Certified Cloud Practitioner</h3>
-            <p class="meta" data-i18n="certs.ccpMeta">Amazon Web Services (AWS) · Noviembre 2026</p>
-            <p data-i18n="certs.ccpDesc">
-              Validación de conocimientos fundamentales de la nube AWS: arquitectura global, seguridad y cumplimiento,
-              servicios principales, precios y soporte.
-            </p>
-            <div class="cert-verify" data-i18n="certs.ccpVerify">
-              Insignia / enlace de verificación Credly listo para vincular
-            </div>
-          </article>
+      <div class="grid-3">
+        <article class="card cert-card cert-earned">
+          <div class="cert-top">
+            <img class="cert-badge-img" src="assets/logos/aws-ccp.svg" alt="AWS Certified Cloud Practitioner badge" width="56" height="62" loading="lazy">
+            <span class="status-pill status-active" data-i18n="certs.statusActive">Obtenida</span>
+          </div>
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <p class="meta" data-i18n="certs.ccpMeta">Amazon Web Services (AWS) · Noviembre 2026</p>
+          <p data-i18n="certs.ccpDesc">
+            Validación de conocimientos fundamentales de la nube AWS: arquitectura global, seguridad y cumplimiento,
+            servicios principales, precios y soporte.
+          </p>
+          <div class="cert-verify" data-i18n="certs.ccpVerify">
+            Insignia / enlace de verificación Credly listo para vincular
+          </div>
+        </article>
 
-          <article class="card cert-card cert-upcoming">
-            <div class="cert-top">
-              <img class="cert-badge-img upcoming" src="assets/logos/aws-saa.svg" alt="AWS Certified Solutions Architect Associate badge" width="56" height="62" loading="lazy">
-              <span class="status-pill status-next" data-i18n="certs.statusNext">Próximo objetivo</span>
-            </div>
-            <h3>AWS Certified Solutions Architect – Associate</h3>
-            <p class="meta" data-i18n="certs.saaMeta">Amazon Web Services (AWS) · En preparación (SAA-C03)</p>
-            <p data-i18n="certs.saaDesc">
-              Diseño de arquitecturas resilientes, seguras, de alto rendimiento y optimizadas en costes sobre AWS
-              (VPC, EC2, S3, RDS, IAM y serverless).
-            </p>
-          </article>
-        </div>
-      </section>
-    </div>
+        <article class="card cert-card cert-upcoming">
+          <div class="cert-top">
+            <img class="cert-badge-img upcoming" src="assets/logos/aws-saa.svg" alt="AWS Certified Solutions Architect Associate badge" width="56" height="62" loading="lazy">
+            <span class="status-pill status-next" data-i18n="certs.statusNext">Próximo objetivo</span>
+          </div>
+          <h3>AWS Certified Solutions Architect – Associate</h3>
+          <p class="meta" data-i18n="certs.saaMeta">Amazon Web Services (AWS) · En preparación (SAA-C03)</p>
+          <p data-i18n="certs.saaDesc">
+            Diseño de arquitecturas resilientes, seguras, de alto rendimiento y optimizadas en costes sobre AWS
+            (VPC, EC2, S3, RDS, IAM y serverless).
+          </p>
+        </article>
 
-    <!-- TAB 5: INFRAESTRUCTURA -->
-    <div class="tab-panel" id="panel-infraestructura" data-tab-panel="infraestructura" role="tabpanel" hidden>
-      <section style="border-top: none;">
-        <div class="section-head">
+        <article class="card cert-card cert-upcoming">
+          <div class="cert-top">
+            <img class="cert-badge-img upcoming" src="assets/logos/cisco-python.svg" alt="Cisco Networking Academy Python Essentials 1 badge" width="56" height="62" loading="lazy">
+            <span class="status-pill status-next" data-i18n="certs.statusNext">Próximo objetivo</span>
+          </div>
+          <h3 data-i18n="certs.pyTitle">Cisco Networking Academy — Fundamentos de Python 1</h3>
+          <p class="meta" data-i18n="certs.pyMeta">Cisco Networking Academy · En preparación</p>
+          <p data-i18n="certs.pyDesc">
+            Fundamentos de programación en Python aplicados a automatización, scripting de sistemas, estructuras de datos
+            y resolución algorítmica de problemas.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: INFRAESTRUCTURA -->
+    <section id="infraestructura" class="main-section">
+      <div class="section-head">
+        <div>
           <h2 class="section-title" data-i18n="arch.sectionTitle">Arquitectura en vivo (AWS)</h2>
           <p class="section-subtitle" data-i18n="arch.sectionSub">Cómo funciona esta web paso a paso</p>
         </div>
 
-        <div class="card arch-card">
-          <div class="arch-toolbar">
-            <div class="arch-legend">
-              <span class="legend-item">
-                <span class="legend-line" aria-hidden="true"></span>
-                <span data-i18n="arch.legendStatic">Web estática (HTTPS / OAC)</span>
-              </span>
-              <span class="legend-item">
-                <span class="legend-line dashed" aria-hidden="true"></span>
-                <span data-i18n="arch.legendApi">Contador de visitas (/api/visits)</span>
-              </span>
-            </div>
-            <span class="arch-hint" data-i18n="arch.hint">Haz clic en cualquier bloque para ver el detalle</span>
+        <div class="infra-head-actions">
+          <div class="visitor-pill" id="visitor-pill" title="DynamoDB + Lambda">
+            <span class="visitor-dot" id="visitor-dot" aria-hidden="true"></span>
+            <span data-i18n="visitor.label">Visitas</span>:
+            <strong id="visitor-count">—</strong>
           </div>
 
-          <div class="arch-diagram-wrap">
-            <svg class="arch-svg" viewBox="0 0 820 340" role="img" aria-label="Diagrama de arquitectura AWS del portfolio">
-              <defs>
-                <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
-                </marker>
-                <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-amber-fill" />
-                </marker>
-              </defs>
-
-              <!-- Connectors -->
-              <path class="flow-static" d="M 134 148 L 170 148" marker-end="url(#arrow-teal)" />
-              <text class="flow-label" x="152" y="138" text-anchor="middle">HTTPS</text>
-
-              <path class="flow-static" d="M 261 78 L 261 104" marker-end="url(#arrow-teal)" />
-              <text class="flow-label" x="304" y="95" text-anchor="middle">DNS + TLS</text>
-
-              <path class="flow-static" d="M 350 132 C 382 132, 382 65, 414 65" marker-end="url(#arrow-teal)" />
-              <text class="flow-label" x="383" y="84" text-anchor="middle">OAC</text>
-
-              <path class="flow-dynamic" d="M 350 168 C 382 168, 382 185, 414 185" marker-end="url(#arrow-amber)" />
-              <text class="flow-label" x="382" y="196" text-anchor="middle">/api</text>
-
-              <path class="flow-dynamic" d="M 592 185 L 632 185" marker-end="url(#arrow-amber)" />
-              <text class="flow-label" x="612" y="175" text-anchor="middle">SDK</text>
-
-              <!-- Node: Visitor -->
-              <g class="arch-node" data-node="visitor" tabindex="0" role="button" aria-label="Visitor Browser">
-                <rect class="node-box" x="16" y="108" width="118" height="80" rx="10" />
-                <rect class="node-badge" x="26" y="118" width="54" height="18" rx="5" />
-                <text class="node-region" x="53" y="130" text-anchor="middle">CLIENT</text>
-                <text class="node-title" x="26" y="154" data-svg-i18n="node.visitor.shortTitle">Visitante</text>
-                <text class="node-sub" x="26" y="172" data-svg-i18n="node.visitor.shortSub">Navegador HTTPS</text>
-              </g>
-
-              <!-- Node: Route 53 + ACM -->
-              <g class="arch-node" data-node="dns" tabindex="0" role="button" aria-label="Route 53 and ACM">
-                <rect class="node-box" x="172" y="16" width="178" height="62" rx="10" />
-                <rect class="node-badge" x="182" y="24" width="68" height="17" rx="5" />
-                <text class="node-region" x="216" y="36" text-anchor="middle">us-east-1</text>
-                <text class="node-title" x="182" y="56">Route 53 + ACM</text>
-                <text class="node-sub" x="182" y="70">romuchi.cat · TLS 1.2</text>
-              </g>
-
-              <!-- Node: CloudFront -->
-              <g class="arch-node active" data-node="cloudfront" tabindex="0" role="button" aria-label="Amazon CloudFront">
-                <rect class="node-box" x="172" y="106" width="178" height="86" rx="10" />
-                <rect class="node-badge" x="182" y="116" width="58" height="18" rx="5" />
-                <text class="node-region" x="211" y="128" text-anchor="middle">EDGE CDN</text>
-                <text class="node-title" x="182" y="152">Amazon CloudFront</text>
-                <text class="node-sub" x="182" y="170">PriceClass_100 · OAC</text>
-                <text class="node-sub" x="182" y="184">HTTP → HTTPS</text>
-              </g>
-
-              <!-- Node: S3 -->
-              <g class="arch-node" data-node="s3" tabindex="0" role="button" aria-label="Amazon S3">
-                <rect class="node-box" x="416" y="24" width="188" height="82" rx="10" />
-                <rect class="node-badge" x="426" y="34" width="68" height="18" rx="5" />
-                <text class="node-region" x="460" y="46" text-anchor="middle">eu-north-1</text>
-                <text class="node-title" x="426" y="70">Amazon S3</text>
-                <text class="node-sub" x="426" y="88" data-svg-i18n="node.s3.shortSub">Bucket privado · SSE-S3</text>
-              </g>
-
-              <!-- Node: Lambda -->
-              <g class="arch-node" data-node="lambda" tabindex="0" role="button" aria-label="AWS Lambda">
-                <rect class="node-box" x="416" y="146" width="176" height="80" rx="10" />
-                <rect class="node-badge" x="426" y="156" width="68" height="18" rx="5" />
-                <text class="node-region" x="460" y="168" text-anchor="middle">eu-north-1</text>
-                <text class="node-title" x="426" y="192">AWS Lambda</text>
-                <text class="node-sub" x="426" y="210">Python 3.12 · Func URL</text>
-              </g>
-
-              <!-- Node: DynamoDB -->
-              <g class="arch-node" data-node="dynamodb" tabindex="0" role="button" aria-label="Amazon DynamoDB">
-                <rect class="node-box" x="634" y="146" width="170" height="80" rx="10" />
-                <rect class="node-badge" x="644" y="156" width="68" height="18" rx="5" />
-                <text class="node-region" x="678" y="168" text-anchor="middle">eu-north-1</text>
-                <text class="node-title" x="644" y="192">Amazon DynamoDB</text>
-                <text class="node-sub" x="644" y="210" data-svg-i18n="node.dynamodb.shortSub">1 RCU/WCU · Visitas</text>
-              </g>
-
-              <!-- Governance & IaC Layer -->
-              <g class="arch-node" data-node="terraform" tabindex="0" role="button" aria-label="Terraform IaC">
-                <rect class="node-box" x="16" y="254" width="386" height="68" rx="10" />
-                <rect class="node-badge" x="28" y="263" width="44" height="17" rx="5" />
-                <text class="node-region" x="50" y="275" text-anchor="middle">IaC</text>
-                <text class="node-title" x="28" y="296">Terraform</text>
-                <text class="node-sub" x="28" y="312" data-svg-i18n="node.terraform.shortSub">Infraestructura versionada (infra/*.tf)</text>
-              </g>
-
-              <g class="arch-node" data-node="budgets" tabindex="0" role="button" aria-label="AWS Budgets">
-                <rect class="node-box" x="418" y="254" width="386" height="68" rx="10" />
-                <rect class="node-badge" x="430" y="263" width="60" height="17" rx="5" />
-                <text class="node-region" x="460" y="275" text-anchor="middle">FINOPS</text>
-                <text class="node-title" x="430" y="296">AWS Budgets</text>
-                <text class="node-sub" x="430" y="312" data-svg-i18n="node.budgets.shortSub">Límite $1.00 USD/mes + alertas</text>
-              </g>
+          <a class="btn btn-github btn-sm" href="https://github.com/Romanchuchi/romuchi-portfolio" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
             </svg>
-          </div>
+            <span data-i18n="arch.repoBtn">Repo Terraform en GitHub</span>
+          </a>
+        </div>
+      </div>
 
-          <div class="arch-pills" role="tablist" aria-label="Componentes AWS">
-            <button type="button" class="arch-pill" data-node="visitor" data-i18n="arch.pillVisitor">Visitante</button>
-            <button type="button" class="arch-pill" data-node="dns">Route 53 + ACM</button>
-            <button type="button" class="arch-pill active" data-node="cloudfront">CloudFront</button>
-            <button type="button" class="arch-pill" data-node="s3">S3</button>
-            <button type="button" class="arch-pill" data-node="lambda">Lambda</button>
-            <button type="button" class="arch-pill" data-node="dynamodb">DynamoDB</button>
-            <button type="button" class="arch-pill" data-node="terraform">Terraform</button>
-            <button type="button" class="arch-pill" data-node="budgets">Budgets</button>
+      <div class="card arch-card">
+        <div class="arch-toolbar">
+          <div class="arch-legend">
+            <span class="legend-item">
+              <span class="legend-line" aria-hidden="true"></span>
+              <span data-i18n="arch.legendStatic">Web estática (HTTPS / OAC)</span>
+            </span>
+            <span class="legend-item">
+              <span class="legend-line dashed" aria-hidden="true"></span>
+              <span data-i18n="arch.legendApi">Contador de visitas (/api/visits)</span>
+            </span>
           </div>
+          <span class="arch-hint" data-i18n="arch.hint">Haz clic en cualquier bloque para ver el detalle</span>
+        </div>
 
-          <div class="arch-inspector" id="arch-inspector" aria-live="polite">
-            <div class="arch-inspector-head">
-              <h4 id="inspector-title">Amazon CloudFront</h4>
-              <span class="arch-chip" id="inspector-region">Global Edge (PriceClass_100)</span>
-            </div>
-            <p id="inspector-desc"></p>
-            <div class="arch-inspector-meta">
-              <span id="inspector-security"></span>
-              <span id="inspector-cost"></span>
-            </div>
+        <div class="arch-diagram-wrap">
+          <svg class="arch-svg" viewBox="0 0 820 340" role="img" aria-label="Diagrama de arquitectura AWS del portfolio">
+            <defs>
+              <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
+              </marker>
+              <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-amber-fill" />
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <path class="flow-static" d="M 134 148 L 170 148" marker-end="url(#arrow-teal)" />
+            <text class="flow-label" x="152" y="138" text-anchor="middle">HTTPS</text>
+
+            <path class="flow-static" d="M 261 78 L 261 104" marker-end="url(#arrow-teal)" />
+            <text class="flow-label" x="304" y="95" text-anchor="middle">DNS + TLS</text>
+
+            <path class="flow-static" d="M 350 132 C 382 132, 382 65, 414 65" marker-end="url(#arrow-teal)" />
+            <text class="flow-label" x="383" y="84" text-anchor="middle">OAC</text>
+
+            <path class="flow-dynamic" d="M 350 168 C 382 168, 382 185, 414 185" marker-end="url(#arrow-amber)" />
+            <text class="flow-label" x="382" y="196" text-anchor="middle">/api</text>
+
+            <path class="flow-dynamic" d="M 592 185 L 632 185" marker-end="url(#arrow-amber)" />
+            <text class="flow-label" x="612" y="175" text-anchor="middle">SDK</text>
+
+            <!-- Node: Visitor -->
+            <g class="arch-node" data-node="visitor" tabindex="0" role="button" aria-label="Visitor Browser">
+              <rect class="node-box" x="16" y="108" width="118" height="80" rx="10" />
+              <rect class="node-badge" x="26" y="118" width="54" height="18" rx="5" />
+              <text class="node-region" x="53" y="130" text-anchor="middle">CLIENT</text>
+              <text class="node-title" x="26" y="154" data-svg-i18n="node.visitor.shortTitle">Visitante</text>
+              <text class="node-sub" x="26" y="172" data-svg-i18n="node.visitor.shortSub">Navegador HTTPS</text>
+            </g>
+
+            <!-- Node: Route 53 + ACM -->
+            <g class="arch-node" data-node="dns" tabindex="0" role="button" aria-label="Route 53 and ACM">
+              <rect class="node-box" x="172" y="16" width="178" height="62" rx="10" />
+              <rect class="node-badge" x="182" y="24" width="68" height="17" rx="5" />
+              <text class="node-region" x="216" y="36" text-anchor="middle">us-east-1</text>
+              <text class="node-title" x="182" y="56">Route 53 + ACM</text>
+              <text class="node-sub" x="182" y="70">romuchi.cat · TLS 1.2</text>
+            </g>
+
+            <!-- Node: CloudFront -->
+            <g class="arch-node active" data-node="cloudfront" tabindex="0" role="button" aria-label="Amazon CloudFront">
+              <rect class="node-box" x="172" y="106" width="178" height="86" rx="10" />
+              <rect class="node-badge" x="182" y="116" width="58" height="18" rx="5" />
+              <text class="node-region" x="211" y="128" text-anchor="middle">EDGE CDN</text>
+              <text class="node-title" x="182" y="152">Amazon CloudFront</text>
+              <text class="node-sub" x="182" y="170">PriceClass_100 · OAC</text>
+              <text class="node-sub" x="182" y="184">HTTP → HTTPS</text>
+            </g>
+
+            <!-- Node: S3 -->
+            <g class="arch-node" data-node="s3" tabindex="0" role="button" aria-label="Amazon S3">
+              <rect class="node-box" x="416" y="24" width="188" height="82" rx="10" />
+              <rect class="node-badge" x="426" y="34" width="68" height="18" rx="5" />
+              <text class="node-region" x="460" y="46" text-anchor="middle">eu-north-1</text>
+              <text class="node-title" x="426" y="70">Amazon S3</text>
+              <text class="node-sub" x="426" y="88" data-svg-i18n="node.s3.shortSub">Bucket privado · SSE-S3</text>
+            </g>
+
+            <!-- Node: Lambda -->
+            <g class="arch-node" data-node="lambda" tabindex="0" role="button" aria-label="AWS Lambda">
+              <rect class="node-box" x="416" y="146" width="176" height="80" rx="10" />
+              <rect class="node-badge" x="426" y="156" width="68" height="18" rx="5" />
+              <text class="node-region" x="460" y="168" text-anchor="middle">eu-north-1</text>
+              <text class="node-title" x="426" y="192">AWS Lambda</text>
+              <text class="node-sub" x="426" y="210">Python 3.12 · Func URL</text>
+            </g>
+
+            <!-- Node: DynamoDB -->
+            <g class="arch-node" data-node="dynamodb" tabindex="0" role="button" aria-label="Amazon DynamoDB">
+              <rect class="node-box" x="634" y="146" width="170" height="80" rx="10" />
+              <rect class="node-badge" x="644" y="156" width="68" height="18" rx="5" />
+              <text class="node-region" x="678" y="168" text-anchor="middle">eu-north-1</text>
+              <text class="node-title" x="644" y="192">Amazon DynamoDB</text>
+              <text class="node-sub" x="644" y="210" data-svg-i18n="node.dynamodb.shortSub">1 RCU/WCU · Visitas</text>
+            </g>
+
+            <!-- Governance & IaC Layer -->
+            <g class="arch-node" data-node="terraform" tabindex="0" role="button" aria-label="Terraform IaC">
+              <rect class="node-box" x="16" y="254" width="386" height="68" rx="10" />
+              <rect class="node-badge" x="28" y="263" width="44" height="17" rx="5" />
+              <text class="node-region" x="50" y="275" text-anchor="middle">IaC</text>
+              <text class="node-title" x="28" y="296">Terraform</text>
+              <text class="node-sub" x="28" y="312" data-svg-i18n="node.terraform.shortSub">Infraestructura versionada (infra/*.tf)</text>
+            </g>
+
+            <g class="arch-node" data-node="budgets" tabindex="0" role="button" aria-label="AWS Budgets">
+              <rect class="node-box" x="418" y="254" width="386" height="68" rx="10" />
+              <rect class="node-badge" x="430" y="263" width="60" height="17" rx="5" />
+              <text class="node-region" x="460" y="275" text-anchor="middle">FINOPS</text>
+              <text class="node-title" x="430" y="296">AWS Budgets</text>
+              <text class="node-sub" x="430" y="312" data-svg-i18n="node.budgets.shortSub">Límite $1.00 USD/mes + alertas</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="arch-pills" role="tablist" aria-label="Componentes AWS">
+          <button type="button" class="arch-pill" data-node="visitor" data-i18n="arch.pillVisitor">Visitante</button>
+          <button type="button" class="arch-pill" data-node="dns">Route 53 + ACM</button>
+          <button type="button" class="arch-pill active" data-node="cloudfront">CloudFront</button>
+          <button type="button" class="arch-pill" data-node="s3">S3</button>
+          <button type="button" class="arch-pill" data-node="lambda">Lambda</button>
+          <button type="button" class="arch-pill" data-node="dynamodb">DynamoDB</button>
+          <button type="button" class="arch-pill" data-node="terraform">Terraform</button>
+          <button type="button" class="arch-pill" data-node="budgets">Budgets</button>
+        </div>
+
+        <div class="arch-inspector" id="arch-inspector" aria-live="polite">
+          <div class="arch-inspector-head">
+            <h4 id="inspector-title">Amazon CloudFront</h4>
+            <span class="arch-chip" id="inspector-region">Global Edge (PriceClass_100)</span>
+          </div>
+          <p id="inspector-desc"></p>
+          <div class="arch-inspector-meta">
+            <span id="inspector-security"></span>
+            <span id="inspector-cost"></span>
           </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <!-- Email Quick-Action Modal -->
@@ -559,6 +711,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261219c" defer></script>
+  <script src="app.js?v=20261222a" defer></script>
 </body>
 </html>
