@@ -572,19 +572,20 @@ h1 {
   padding: 10px 18px;
   border-radius: var(--radius-sm);
   font-family: inherit;
-  font-size: 0.92rem;
-  font-weight: 500;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
   cursor: pointer;
   box-shadow: var(--shadow-sm);
-  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
 .btn:hover {
   text-decoration: none;
-  border-color: var(--border-strong);
+  border-color: var(--accent);
+  background: rgba(84, 140, 255, 0.18);
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
 }
@@ -596,13 +597,18 @@ h1 {
 }
 
 html[data-theme="dark"] .btn-primary {
-  color: #141210;
-  font-weight: 600;
+  color: #050505;
+  font-weight: 700;
 }
 
 .btn-primary:hover {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-primary:hover {
+  color: #050505;
 }
 
 /* Quick Stats Strip */
@@ -845,27 +851,107 @@ section {
 
 /* Social Buttons (LinkedIn & GitHub) */
 .btn-linkedin {
-  border-color: rgba(10, 102, 194, 0.35);
+  background: rgba(10, 102, 194, 0.09);
+  border-color: rgba(10, 102, 194, 0.38);
   color: #0a66c2;
 }
 
 .btn-linkedin:hover {
   border-color: #0a66c2;
-  background: rgba(10, 102, 194, 0.08);
+  background: rgba(10, 102, 194, 0.16);
 }
 
 html[data-theme="dark"] .btn-linkedin {
-  border-color: rgba(96, 165, 250, 0.38);
+  background: rgba(96, 165, 250, 0.14);
+  border-color: rgba(96, 165, 250, 0.42);
   color: #60a5fa;
 }
 
 html[data-theme="dark"] .btn-linkedin:hover {
   border-color: #60a5fa;
-  background: rgba(96, 165, 250, 0.12);
+  background: rgba(96, 165, 250, 0.22);
+}
+
+.btn-github {
+  background: #121620;
+  border-color: #252c3b;
+  color: #ffffff;
 }
 
 .btn-github:hover {
-  border-color: var(--text);
+  background: #1d2433;
+  border-color: #3a4459;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-github {
+  background: #1f2636;
+  border-color: #3e4b66;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-github:hover {
+  background: #2a3347;
+  border-color: var(--accent);
+}
+
+/* Project Timeline */
+.timeline {
+  position: relative;
+  padding-left: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--border);
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -25px;
+  top: 18px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--accent-border);
+}
+
+.timeline-item.upcoming .timeline-marker {
+  background: var(--surface);
+  border: 2px dashed var(--amber);
+  box-shadow: none;
+}
+
+.timeline-date {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.timeline-item.upcoming .timeline-date {
+  color: var(--amber-text);
+}
+
+.timeline-card-upcoming {
+  border-style: dashed;
   background: var(--surface-subtle);
 }
 
@@ -940,13 +1026,14 @@ html[data-theme="dark"] .btn-linkedin:hover {
 }
 
 .tag {
-  font-size: 0.8rem;
-  padding: 3px 10px;
-  border-radius: 6px;
-  background: var(--bg);
+  font-size: 0.75rem;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
   border: 1px solid var(--border);
-  color: var(--text);
+  color: var(--muted);
   font-weight: 500;
+  cursor: default;
 }
 
 /* Interactive Architecture Diagram */

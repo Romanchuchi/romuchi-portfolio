@@ -12,7 +12,7 @@
       meta: {
         title: "Román Muñoz Soto — Sistemas, Redes & Cloud AWS",
         description:
-          "Portfolio de Román Muñoz Soto, Técnico de Sistemas e Infraestructura IT (ASIX), AWS Certified Cloud Practitioner y estudiante de Especialización en Cloud Computing."
+          "Portfolio de Román Muñoz Soto, Técnico de Sistemas e Infraestructura IT (ASIR), AWS Certified Cloud Practitioner y estudiante de Especialización en Cloud Computing."
       },
       nav: {
         about: "Sobre mí",
@@ -34,7 +34,7 @@
         badge: "AWS Certified Cloud Practitioner · Barcelona",
         subtitle: "Técnico de Sistemas e Infraestructura IT · Cloud Computing",
         lead:
-          "Técnico en Administración de Sistemas Informáticos en Red (ASIX) con sólida base en administración de sistemas, redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing. Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando infraestructura Windows y Linux.",
+          "Técnico en Administración de Sistemas Informáticos en Red (ASIR) con sólida base en administración de sistemas, redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing. Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando infraestructura Windows y Linux.",
         ctaContact: "Contactar por email",
         ctaArch: "Explorar diagrama AWS",
         avatarHint: "Espacio para foto de perfil"
@@ -82,9 +82,23 @@
       betterLife: {
         client: "Cliente"
       },
+      rag: {
+        uiSub: "Consulta normalizada",
+        embedSub: "Vectorización local",
+        dbSub: "Top 3 chunks (5 .txt)",
+        llmSub: "Respuesta con contexto"
+      },
       projects: {
         sectionTitle: "Proyectos",
-        sectionSub: "Proyectos reales desplegados en la nube",
+        sectionSub: "Línea temporal de proyectos reales en la nube y sistemas",
+        date2027: "2027 · Próximamente",
+        y2027Title: "Nuevos proyectos Cloud & Automatización (2027)",
+        y2027Meta: "Roadmap 2027",
+        y2027Intro:
+          "Espacio reservado para los próximos proyectos que desarrollaré durante la Especialización en Cloud Computing y la preparación de AWS Solutions Architect – Associate (arquitecturas multi-tier, CI/CD y automatización).",
+        dateP1: "Diciembre 2026 · Actual",
+        dateP2: "Enero – Mayo 2026",
+        dateP3: "Abril 2026",
         viewDiagramBtn: "Ver diagrama de arquitectura",
         viewRepoBtn: "Ver código en GitHub",
         p1Title: "Portfolio estático serverless + contador en AWS (esta web)",
@@ -100,7 +114,7 @@
         p1Li4:
           "<strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.",
         p2Title: "Better Life — Infraestructura Docker en AWS EC2",
-        p2Meta: "ASIX · Docker Compose · Nginx + SSL",
+        p2Meta: "ASIR · Docker Compose · Nginx + SSL",
         p2Intro:
           "Proyecto colaborativo en el que me encargué de diseñar, dockerizar y asegurar toda la infraestructura de despliegue sobre una instancia AWS EC2 con IP Elástica y dominio DuckDNS.",
         p2Li1:
@@ -108,7 +122,17 @@
         p2Li2:
           "<strong>Segmentación de red:</strong> Dos redes Docker aisladas (<code>frontend_net</code> y <code>backend_net</code>) para que PostgreSQL y pgAdmin no queden expuestos al exterior.",
         p2Li3:
-          "<strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>."
+          "<strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>.",
+        p3Title: "Roman-eStore — Soporte Inteligente con IA (RAG local)",
+        p3Meta: "Python · Ollama · ChromaDB · Gradio",
+        p3Intro:
+          "Sistema de Generación Aumentada por Recuperación (RAG) 100% local para atención al cliente de una tienda tecnológica, evitando alucinaciones al responder exclusivamente desde su base de conocimiento.",
+        p3Li1:
+          "<strong>Indexación y chunking:</strong> Lectura de 5 archivos en <code>knowledge-base/</code> (FAQs, envíos, garantías, identidad y catálogo) vectorizados con <code>nomic-embed-text</code>.",
+        p3Li2:
+          "<strong>Recuperación semántica:</strong> Almacenamiento persistente en <strong>ChromaDB</strong> (<code>roman_estore_db</code>) recuperando los 3 fragmentos más relevantes por consulta.",
+        p3Li3:
+          "<strong>Control de alucinaciones:</strong> Generación mediante <strong>Llama 3.2</strong> en Ollama validada con pruebas de lógica de envíos, identidad corporativa y rechazo de productos inexistentes."
       },
       hobbies: {
         sectionTitle: "Más allá del teclado",
@@ -136,7 +160,7 @@
         sectionTitle: "Formación académica",
         cloudTitle: "Especialización en Cloud Computing",
         cloudMeta: "Institut TIC de Barcelona · Septiembre 2026 – Actualidad",
-        asixTitle: "CFGS Administración de Sistemas Informáticos en Red (ASIX)",
+        asixTitle: "CFGS Administración de Sistemas Informáticos en Red (ASIR)",
         bachTitle: "Bachillerato Tecnológico"
       },
       skills: {
@@ -253,9 +277,23 @@
       betterLife: {
         client: "Client"
       },
+      rag: {
+        uiSub: "Consulta normalitzada",
+        embedSub: "Vectorització local",
+        dbSub: "Top 3 fragments (5 .txt)",
+        llmSub: "Resposta amb context"
+      },
       projects: {
         sectionTitle: "Projectes",
-        sectionSub: "Projectes reals desplegats al núvol",
+        sectionSub: "Línia temporal de projectes reals al núvol i sistemes",
+        date2027: "2027 · Properament",
+        y2027Title: "Nous projectes Cloud & Automatització (2027)",
+        y2027Meta: "Roadmap 2027",
+        y2027Intro:
+          "Espai reservat per als pròxims projectes que desenvoluparé durant l'Especialització en Cloud Computing i la preparació d'AWS Solutions Architect – Associate (arquitectures multi-tier, CI/CD i automatització).",
+        dateP1: "Desembre 2026 · Actual",
+        dateP2: "Gener – Maig 2026",
+        dateP3: "Abril 2026",
         viewDiagramBtn: "Veure diagrama d'arquitectura",
         viewRepoBtn: "Veure codi a GitHub",
         p1Title: "Portfolio estàtic serverless + comptador a AWS (aquesta web)",
@@ -279,7 +317,17 @@
         p2Li2:
           "<strong>Segmentació de xarxa:</strong> Dues xarxes Docker aïllades (<code>frontend_net</code> i <code>backend_net</code>) perquè PostgreSQL i pgAdmin no quedin exposats a l'exterior.",
         p2Li3:
-          "<strong>Pila de microserveis:</strong> Frontend estàtic en Nginx, backend en <strong>Django + Gunicorn</strong> amb exportació d'estàtics (<code>collectstatic</code>) i persistència a <strong>PostgreSQL 15</strong>."
+          "<strong>Pila de microserveis:</strong> Frontend estàtic en Nginx, backend en <strong>Django + Gunicorn</strong> amb exportació d'estàtics (<code>collectstatic</code>) i persistència a <strong>PostgreSQL 15</strong>.",
+        p3Title: "Roman-eStore — Suport Intel·ligent amb IA (RAG local)",
+        p3Meta: "Python · Ollama · ChromaDB · Gradio",
+        p3Intro:
+          "Sistema de Generació Augmentada per Recuperació (RAG) 100% local per a atenció al client d'una botiga tecnològica, evitant al·lucinacions en respondre exclusivament des de la seva base de coneixement.",
+        p3Li1:
+          "<strong>Indexació i chunking:</strong> Lectura de 5 fitxers a <code>knowledge-base/</code> (FAQs, enviaments, garanties, identitat i catàleg) vectoritzats amb <code>nomic-embed-text</code>.",
+        p3Li2:
+          "<strong>Recuperació semàntica:</strong> Emmagatzematge persistent a <strong>ChromaDB</strong> (<code>roman_estore_db</code>) recuperant els 3 fragments més rellevants per consulta.",
+        p3Li3:
+          "<strong>Control d'al·lucinacions:</strong> Generació mitjançant <strong>Llama 3.2</strong> a Ollama validada amb proves de lògica d'enviaments, identitat corporativa i rebuig de productes inexistents."
       },
       hobbies: {
         sectionTitle: "Més enllà del teclat",
@@ -354,7 +402,7 @@
       meta: {
         title: "Román Muñoz Soto — Systems, Networking & AWS Cloud",
         description:
-          "Portfolio of Román Muñoz Soto, IT Systems & Infrastructure Technician (ASIX), AWS Certified Cloud Practitioner, and Cloud Computing Specialization student."
+          "Portfolio of Román Muñoz Soto, IT Systems & Infrastructure Technician (ASIR/ASIX), AWS Certified Cloud Practitioner, and Cloud Computing Specialization student."
       },
       nav: {
         about: "About me",
@@ -376,7 +424,7 @@
         badge: "AWS Certified Cloud Practitioner · Barcelona",
         subtitle: "IT Systems & Infrastructure Technician · Cloud Computing",
         lead:
-          "Network & Computer Systems Administration Technician (ASIX) with a strong foundation in systems administration, networking, and security, currently completing a Specialization in Cloud Computing. I have 7 months of corporate experience supporting 200+ users and administering Windows and Linux infrastructure.",
+          "Network & Computer Systems Administration Technician (ASIR/ASIX) with a strong foundation in systems administration, networking, and security, currently completing a Specialization in Cloud Computing. I have 7 months of corporate experience supporting 200+ users and administering Windows and Linux infrastructure.",
         ctaContact: "Send an email",
         ctaArch: "Explore AWS diagram",
         avatarHint: "Profile photo placeholder"
@@ -424,9 +472,23 @@
       betterLife: {
         client: "Client"
       },
+      rag: {
+        uiSub: "Normalized query",
+        embedSub: "Local vectorization",
+        dbSub: "Top 3 chunks (5 .txt)",
+        llmSub: "Context-grounded reply"
+      },
       projects: {
         sectionTitle: "Projects",
-        sectionSub: "Real cloud deployments",
+        sectionSub: "Timeline of real cloud & systems projects",
+        date2027: "2027 · Coming soon",
+        y2027Title: "Upcoming Cloud & Automation Projects (2027)",
+        y2027Meta: "2027 Roadmap",
+        y2027Intro:
+          "Reserved space for upcoming projects I will build during my Cloud Computing Specialization and AWS Solutions Architect – Associate preparation (multi-tier architectures, CI/CD, and automation).",
+        dateP1: "December 2026 · Current",
+        dateP2: "January – May 2026",
+        dateP3: "April 2026",
         viewDiagramBtn: "View architecture diagram",
         viewRepoBtn: "View code on GitHub",
         p1Title: "Serverless Static Portfolio + Visitor Counter on AWS (this site)",
@@ -442,7 +504,7 @@
         p1Li4:
           "<strong>TLS, DNS & FinOps:</strong> ACM certificate in <code>us-east-1</code>, Route 53 DNS validation, and a $1.00 USD monthly alert in AWS Budgets.",
         p2Title: "Better Life — Docker Infrastructure on AWS EC2",
-        p2Meta: "ASIX · Docker Compose · Nginx + SSL",
+        p2Meta: "ASIR/ASIX · Docker Compose · Nginx + SSL",
         p2Intro:
           "Collaborative project where I designed, containerized, and secured the full deployment infrastructure on an AWS EC2 instance with an Elastic IP and DuckDNS domain.",
         p2Li1:
@@ -450,7 +512,17 @@
         p2Li2:
           "<strong>Network segmentation:</strong> Two isolated Docker networks (<code>frontend_net</code> and <code>backend_net</code>) keeping PostgreSQL and pgAdmin unexposed to the public internet.",
         p2Li3:
-          "<strong>Microservices stack:</strong> Static Nginx frontend, <strong>Django + Gunicorn</strong> backend with static export (<code>collectstatic</code>), and persistent <strong>PostgreSQL 15</strong>."
+          "<strong>Microservices stack:</strong> Static Nginx frontend, <strong>Django + Gunicorn</strong> backend with static export (<code>collectstatic</code>), and persistent <strong>PostgreSQL 15</strong>.",
+        p3Title: "Roman-eStore — Local AI Support Assistant (RAG)",
+        p3Meta: "Python · Ollama · ChromaDB · Gradio",
+        p3Intro:
+          "100% local Retrieval-Augmented Generation (RAG) customer support system for a tech store, preventing hallucinations by answering strictly from its knowledge base.",
+        p3Li1:
+          "<strong>Indexing & chunking:</strong> Parsed 5 <code>knowledge-base/</code> files (FAQs, shipping, warranties, company info, and catalog) vectorized with <code>nomic-embed-text</code>.",
+        p3Li2:
+          "<strong>Semantic retrieval:</strong> Persistent <strong>ChromaDB</strong> vector store (<code>roman_estore_db</code>) fetching the top 3 most relevant chunks per query.",
+        p3Li3:
+          "<strong>Hallucination guardrails:</strong> Local <strong>Llama 3.2</strong> generation via Ollama validated against shipping logic, brand identity, and out-of-catalog rejection tests."
       },
       hobbies: {
         sectionTitle: "Beyond the keyboard",
@@ -478,7 +550,7 @@
         sectionTitle: "Education",
         cloudTitle: "Specialization in Cloud Computing",
         cloudMeta: "Institut TIC de Barcelona · September 2026 – Present",
-        asixTitle: "Higher National Diploma in Networked Systems Administration (ASIX)",
+        asixTitle: "Higher National Diploma in Networked Systems Administration (ASIR/ASIX)",
         bachTitle: "Technological Baccalaureate"
       },
       skills: {

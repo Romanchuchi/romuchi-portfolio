@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Román Muñoz Soto — Sistemas, Redes &amp; Cloud AWS</title>
-  <meta name="description" content="Portfolio de Román Muñoz Soto, Técnico de Sistemas e Infraestructura IT (ASIX), AWS Certified Cloud Practitioner y estudiante de Especialización en Cloud Computing.">
+  <meta name="description" content="Portfolio de Román Muñoz Soto, Técnico de Sistemas e Infraestructura IT (ASIR), AWS Certified Cloud Practitioner y estudiante de Especialización en Cloud Computing.">
   <meta property="og:title" content="Román Muñoz Soto — Sistemas, Redes & Cloud AWS">
-  <meta property="og:description" content="Técnico de Sistemas e Infraestructura IT (ASIX) y AWS Certified Cloud Practitioner en Barcelona.">
+  <meta property="og:description" content="Técnico de Sistemas e Infraestructura IT (ASIR) y AWS Certified Cloud Practitioner en Barcelona.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/logos/romuchi-logo.svg">
   <script>
@@ -19,7 +19,7 @@
       } catch (_) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261222a">
+  <link rel="stylesheet" href="styles.css?v=20261222b">
 </head>
 <body>
   <header class="site-header">
@@ -90,7 +90,7 @@
           <h1>Román Muñoz Soto</h1>
           <p class="subtitle" data-i18n="hero.subtitle">Técnico de Sistemas e Infraestructura IT · Cloud Computing</p>
           <p class="lead" data-i18n="hero.lead">
-            Técnico en Administración de Sistemas Informáticos en Red (ASIX) con sólida base en administración de sistemas,
+            Técnico en Administración de Sistemas Informáticos en Red (ASIR) con sólida base en administración de sistemas,
             redes y seguridad, actualmente cursando el Curso de Especialización en Cloud Computing.
             Cuento con 7 meses de experiencia en entorno corporativo dando soporte a más de 200 usuarios y administrando
             infraestructura Windows y Linux.
@@ -260,147 +260,248 @@
     <section id="proyectos" class="main-section">
       <div class="section-head">
         <h2 class="section-title" data-i18n="projects.sectionTitle">Proyectos</h2>
-        <p class="section-subtitle" data-i18n="projects.sectionSub">Proyectos reales desplegados en la nube</p>
+        <p class="section-subtitle" data-i18n="projects.sectionSub">Línea temporal de proyectos reales en la nube y sistemas</p>
       </div>
 
-      <article class="card">
-        <div class="card-header">
-          <h3 data-i18n="projects.p1Title">Portfolio estático serverless + contador en AWS (esta web)</h3>
-          <span class="meta" data-i18n="projects.p1Meta">IaC · Always Free / Coste mínimo</span>
-        </div>
-        <p data-i18n="projects.p1Intro">
-          Infraestructura diseñada para operar prácticamente a coste cero utilizando la capa gratuita de AWS y desplegada
-          mediante Infrastructure as Code con Terraform.
-        </p>
-        <ul>
-          <li data-i18n-html="projects.p1Li1">
-            <strong>Almacenamiento privado:</strong> Amazon S3 en <code>eu-north-1</code> (Estocolmo) con bloqueo total de acceso público y cifrado SSE-S3.
-          </li>
-          <li data-i18n-html="projects.p1Li2">
-            <strong>Distribución y seguridad:</strong> Amazon CloudFront (<code>PriceClass_100</code>) conectado a S3 mediante Origin Access Control (OAC) y redirección obligatoria a HTTPS.
-          </li>
-          <li data-i18n-html="projects.p1Li3">
-            <strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).
-          </li>
-          <li data-i18n-html="projects.p1Li4">
-            <strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.
-          </li>
-        </ul>
-        <div class="tags">
-          <span class="tag">AWS S3</span>
-          <span class="tag">CloudFront + OAC</span>
-          <span class="tag">AWS Lambda</span>
-          <span class="tag">DynamoDB</span>
-          <span class="tag">ACM</span>
-          <span class="tag">Route 53</span>
-          <span class="tag">Terraform</span>
-          <span class="tag">AWS Budgets</span>
-        </div>
-        <div class="card-footer-actions">
-          <a class="btn" href="#infraestructura" data-i18n="projects.viewDiagramBtn">Ver diagrama de arquitectura</a>
-          <a class="btn btn-github" href="https://github.com/Romanchuchi/romuchi-portfolio" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-header">
-          <h3 data-i18n="projects.p2Title">Better Life — Infraestructura Docker en AWS EC2</h3>
-          <span class="meta" data-i18n="projects.p2Meta">ASIX · Docker Compose · Nginx + SSL</span>
-        </div>
-        <p data-i18n="projects.p2Intro">
-          Proyecto colaborativo en el que me encargué de diseñar, dockerizar y asegurar toda la infraestructura de despliegue sobre una instancia AWS EC2 con IP Elástica y dominio DuckDNS.
-        </p>
-
-        <div class="mini-arch-wrap">
-          <svg class="mini-arch-svg" viewBox="0 0 760 190" role="img" aria-label="Esquema de arquitectura de Better Life">
-            <defs>
-              <marker id="bl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
-              </marker>
-            </defs>
-
-            <!-- Connectors -->
-            <path class="flow-static" d="M 118 95 L 154 95" marker-end="url(#bl-arrow)" />
-            <path class="flow-static" d="M 326 78 L 372 46" marker-end="url(#bl-arrow)" />
-            <path class="flow-static" d="M 326 112 L 372 138" marker-end="url(#bl-arrow)" />
-            <path class="flow-static" d="M 526 138 L 568 138" marker-end="url(#bl-arrow)" />
-            <path class="flow-static" d="M 656 102 L 656 76" marker-end="url(#bl-arrow)" />
-
-            <!-- Client -->
-            <g class="mini-node">
-              <rect x="10" y="62" width="108" height="66" rx="8" />
-              <text class="mini-tag" x="20" y="80">DUCKDNS</text>
-              <text class="mini-title" x="20" y="99" data-svg-i18n="betterLife.client">Cliente</text>
-              <text class="mini-sub" x="20" y="115">HTTPS (443)</text>
-            </g>
-
-            <!-- Proxy -->
-            <g class="mini-node highlight">
-              <rect x="156" y="54" width="170" height="82" rx="8" />
-              <text class="mini-tag" x="166" y="72">LET'S ENCRYPT · SSL</text>
-              <text class="mini-title" x="166" y="92">Nginx Proxy</text>
-              <text class="mini-sub" x="166" y="108">/ → Frontend</text>
-              <text class="mini-sub" x="166" y="122">/api/ /admin/ → API</text>
-            </g>
-
-            <!-- Frontend -->
-            <g class="mini-node">
-              <rect x="374" y="14" width="152" height="62" rx="8" />
-              <text class="mini-tag" x="384" y="31">frontend_net</text>
-              <text class="mini-title" x="384" y="49">Frontend Web</text>
-              <text class="mini-sub" x="384" y="64">nginx:alpine</text>
-            </g>
-
-            <!-- Backend API -->
-            <g class="mini-node">
-              <rect x="374" y="104" width="152" height="68" rx="8" />
-              <text class="mini-tag" x="384" y="121">frontend + backend</text>
-              <text class="mini-title" x="384" y="140">Django API</text>
-              <text class="mini-sub" x="384" y="156">Gunicorn · /static</text>
-            </g>
-
-            <!-- PostgreSQL -->
-            <g class="mini-node">
-              <rect x="570" y="104" width="176" height="68" rx="8" />
-              <text class="mini-tag" x="580" y="121">backend_net (aislada)</text>
-              <text class="mini-title" x="580" y="140">PostgreSQL 15</text>
-              <text class="mini-sub" x="580" y="156">Volumen persistente</text>
-            </g>
-
-            <!-- pgAdmin -->
-            <g class="mini-node">
-              <rect x="570" y="14" width="176" height="60" rx="8" />
-              <text class="mini-tag" x="580" y="31">ADMIN (8080)</text>
-              <text class="mini-title" x="580" y="49">pgAdmin 4</text>
-              <text class="mini-sub" x="580" y="63">Gestión BD</text>
-            </g>
-          </svg>
+      <div class="timeline">
+        <!-- 2027 Roadmap -->
+        <div class="timeline-item upcoming">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date" data-i18n="projects.date2027">2027 · Próximamente</span>
+          <article class="card timeline-card-upcoming">
+            <div class="card-header">
+              <h3 data-i18n="projects.y2027Title">Nuevos proyectos Cloud &amp; Automatización (2027)</h3>
+              <span class="meta" data-i18n="projects.y2027Meta">Roadmap 2027</span>
+            </div>
+            <p data-i18n="projects.y2027Intro">
+              Espacio reservado para los próximos proyectos que desarrollaré durante la Especialización en Cloud Computing
+              y la preparación de AWS Solutions Architect – Associate (arquitecturas multi-tier, CI/CD y automatización).
+            </p>
+          </article>
         </div>
 
-        <ul>
-          <li data-i18n-html="projects.p2Li1">
-            <strong>Proxy Inverso y TLS:</strong> Contenedor <code>nginx:alpine</code> como única puerta de entrada (80/443), terminación SSL con <strong>Let's Encrypt (Certbot)</strong> y redirección forzosa a HTTPS.
-          </li>
-          <li data-i18n-html="projects.p2Li2">
-            <strong>Segmentación de red:</strong> Dos redes Docker aisladas (<code>frontend_net</code> y <code>backend_net</code>) para que PostgreSQL y pgAdmin no queden expuestos al exterior.
-          </li>
-          <li data-i18n-html="projects.p2Li3">
-            <strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>.
-          </li>
-        </ul>
-        <div class="tags">
-          <span class="tag">AWS EC2</span>
-          <span class="tag">Docker Compose</span>
-          <span class="tag">Nginx Reverse Proxy</span>
-          <span class="tag">Let's Encrypt</span>
-          <span class="tag">Django</span>
-          <span class="tag">PostgreSQL 15</span>
-          <span class="tag">DuckDNS</span>
+        <!-- Dic 2026: romuchi-portfolio -->
+        <div class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date" data-i18n="projects.dateP1">Diciembre 2026 · Actual</span>
+          <article class="card">
+            <div class="card-header">
+              <h3 data-i18n="projects.p1Title">Portfolio estático serverless + contador en AWS (esta web)</h3>
+              <span class="meta" data-i18n="projects.p1Meta">IaC · Always Free / Coste mínimo</span>
+            </div>
+            <p data-i18n="projects.p1Intro">
+              Infraestructura diseñada para operar prácticamente a coste cero utilizando la capa gratuita de AWS y desplegada
+              mediante Infrastructure as Code con Terraform.
+            </p>
+            <ul>
+              <li data-i18n-html="projects.p1Li1">
+                <strong>Almacenamiento privado:</strong> Amazon S3 en <code>eu-north-1</code> (Estocolmo) con bloqueo total de acceso público y cifrado SSE-S3.
+              </li>
+              <li data-i18n-html="projects.p1Li2">
+                <strong>Distribución y seguridad:</strong> Amazon CloudFront (<code>PriceClass_100</code>) conectado a S3 mediante Origin Access Control (OAC) y redirección obligatoria a HTTPS.
+              </li>
+              <li data-i18n-html="projects.p1Li3">
+                <strong>Contador de visitas serverless:</strong> Endpoint <code>/api/visits</code> enrutado por CloudFront hacia AWS Lambda (Python 3.12 ARM64) y Amazon DynamoDB (<code>1 RCU / 1 WCU</code>).
+              </li>
+              <li data-i18n-html="projects.p1Li4">
+                <strong>TLS, DNS y FinOps:</strong> Certificado ACM en <code>us-east-1</code>, validación DNS en Route 53 y presupuesto mensual de $1.00 USD en AWS Budgets.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">AWS S3</span>
+              <span class="tag">CloudFront + OAC</span>
+              <span class="tag">AWS Lambda</span>
+              <span class="tag">DynamoDB</span>
+              <span class="tag">ACM</span>
+              <span class="tag">Route 53</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">AWS Budgets</span>
+            </div>
+            <div class="card-footer-actions">
+              <a class="btn" href="#infraestructura" data-i18n="projects.viewDiagramBtn">Ver diagrama de arquitectura</a>
+              <a class="btn btn-github" href="https://github.com/Romanchuchi/romuchi-portfolio" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+            </div>
+          </article>
         </div>
-        <div class="card-footer-actions">
-          <a class="btn btn-github" href="https://github.com/Romanchuchi/Better-Life-Infraestructure" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+
+        <!-- Ene - May 2026: Better Life -->
+        <div class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date" data-i18n="projects.dateP2">Enero – Mayo 2026</span>
+          <article class="card">
+            <div class="card-header">
+              <h3 data-i18n="projects.p2Title">Better Life — Infraestructura Docker en AWS EC2</h3>
+              <span class="meta" data-i18n="projects.p2Meta">ASIR · Docker Compose · Nginx + SSL</span>
+            </div>
+            <p data-i18n="projects.p2Intro">
+              Proyecto colaborativo en el que me encargué de diseñar, dockerizar y asegurar toda la infraestructura de despliegue sobre una instancia AWS EC2 con IP Elástica y dominio DuckDNS.
+            </p>
+
+            <div class="mini-arch-wrap">
+              <svg class="mini-arch-svg" viewBox="0 0 760 190" role="img" aria-label="Esquema de arquitectura de Better Life">
+                <defs>
+                  <marker id="bl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
+                  </marker>
+                </defs>
+
+                <path class="flow-static" d="M 118 95 L 154 95" marker-end="url(#bl-arrow)" />
+                <path class="flow-static" d="M 326 78 L 372 46" marker-end="url(#bl-arrow)" />
+                <path class="flow-static" d="M 326 112 L 372 138" marker-end="url(#bl-arrow)" />
+                <path class="flow-static" d="M 526 138 L 568 138" marker-end="url(#bl-arrow)" />
+                <path class="flow-static" d="M 656 102 L 656 76" marker-end="url(#bl-arrow)" />
+
+                <g class="mini-node">
+                  <rect x="10" y="62" width="108" height="66" rx="8" />
+                  <text class="mini-tag" x="20" y="80">DUCKDNS</text>
+                  <text class="mini-title" x="20" y="99" data-svg-i18n="betterLife.client">Cliente</text>
+                  <text class="mini-sub" x="20" y="115">HTTPS (443)</text>
+                </g>
+
+                <g class="mini-node highlight">
+                  <rect x="156" y="54" width="170" height="82" rx="8" />
+                  <text class="mini-tag" x="166" y="72">LET'S ENCRYPT · SSL</text>
+                  <text class="mini-title" x="166" y="92">Nginx Proxy</text>
+                  <text class="mini-sub" x="166" y="108">/ → Frontend</text>
+                  <text class="mini-sub" x="166" y="122">/api/ /admin/ → API</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="374" y="14" width="152" height="62" rx="8" />
+                  <text class="mini-tag" x="384" y="31">frontend_net</text>
+                  <text class="mini-title" x="384" y="49">Frontend Web</text>
+                  <text class="mini-sub" x="384" y="64">nginx:alpine</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="374" y="104" width="152" height="68" rx="8" />
+                  <text class="mini-tag" x="384" y="121">frontend + backend</text>
+                  <text class="mini-title" x="384" y="140">Django API</text>
+                  <text class="mini-sub" x="384" y="156">Gunicorn · /static</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="570" y="104" width="176" height="68" rx="8" />
+                  <text class="mini-tag" x="580" y="121">backend_net (aislada)</text>
+                  <text class="mini-title" x="580" y="140">PostgreSQL 15</text>
+                  <text class="mini-sub" x="580" y="156">Volumen persistente</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="570" y="14" width="176" height="60" rx="8" />
+                  <text class="mini-tag" x="580" y="31">ADMIN (8080)</text>
+                  <text class="mini-title" x="580" y="49">pgAdmin 4</text>
+                  <text class="mini-sub" x="580" y="63">Gestión BD</text>
+                </g>
+              </svg>
+            </div>
+
+            <ul>
+              <li data-i18n-html="projects.p2Li1">
+                <strong>Proxy Inverso y TLS:</strong> Contenedor <code>nginx:alpine</code> como única puerta de entrada (80/443), terminación SSL con <strong>Let's Encrypt (Certbot)</strong> y redirección forzosa a HTTPS.
+              </li>
+              <li data-i18n-html="projects.p2Li2">
+                <strong>Segmentación de red:</strong> Dos redes Docker aisladas (<code>frontend_net</code> y <code>backend_net</code>) para que PostgreSQL y pgAdmin no queden expuestos al exterior.
+              </li>
+              <li data-i18n-html="projects.p2Li3">
+                <strong>Pila de microservicios:</strong> Frontend estático en Nginx, backend en <strong>Django + Gunicorn</strong> con exportación de estáticos (<code>collectstatic</code>) y persistencia en <strong>PostgreSQL 15</strong>.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">AWS EC2</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Nginx Reverse Proxy</span>
+              <span class="tag">Let's Encrypt</span>
+              <span class="tag">Django</span>
+              <span class="tag">PostgreSQL 15</span>
+              <span class="tag">DuckDNS</span>
+            </div>
+            <div class="card-footer-actions">
+              <a class="btn btn-github" href="https://github.com/Romanchuchi/Better-Life-Infraestructure" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+            </div>
+          </article>
         </div>
-      </article>
+
+        <!-- Abr 2026: proyecto-ollama-RAG -->
+        <div class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <span class="timeline-date" data-i18n="projects.dateP3">Abril 2026</span>
+          <article class="card">
+            <div class="card-header">
+              <h3 data-i18n="projects.p3Title">Roman-eStore — Soporte Inteligente con IA (RAG local)</h3>
+              <span class="meta" data-i18n="projects.p3Meta">Python · Ollama · ChromaDB · Gradio</span>
+            </div>
+            <p data-i18n="projects.p3Intro">
+              Sistema de Generación Aumentada por Recuperación (RAG) 100% local para atención al cliente de una tienda tecnológica, evitando alucinaciones al responder exclusivamente desde su base de conocimiento.
+            </p>
+
+            <div class="mini-arch-wrap">
+              <svg class="mini-arch-svg" viewBox="0 0 760 116" role="img" aria-label="Flujo RAG de Roman-eStore con Ollama y ChromaDB">
+                <defs>
+                  <marker id="rag-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" class="arrow-teal-fill" />
+                  </marker>
+                </defs>
+
+                <path class="flow-static" d="M 164 58 L 194 58" marker-end="url(#rag-arrow)" />
+                <path class="flow-static" d="M 366 58 L 396 58" marker-end="url(#rag-arrow)" />
+                <path class="flow-static" d="M 564 58 L 594 58" marker-end="url(#rag-arrow)" />
+
+                <g class="mini-node">
+                  <rect x="10" y="20" width="154" height="76" rx="8" />
+                  <text class="mini-tag" x="20" y="38">INTERFAZ WEB</text>
+                  <text class="mini-title" x="20" y="57">Gradio UI</text>
+                  <text class="mini-sub" x="20" y="74" data-svg-i18n="rag.uiSub">Consulta normalizada</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="196" y="20" width="170" height="76" rx="8" />
+                  <text class="mini-tag" x="206" y="38">OLLAMA EMBEDDINGS</text>
+                  <text class="mini-title" x="206" y="57">nomic-embed-text</text>
+                  <text class="mini-sub" x="206" y="74" data-svg-i18n="rag.embedSub">Vectorización local</text>
+                </g>
+
+                <g class="mini-node highlight">
+                  <rect x="398" y="20" width="166" height="76" rx="8" />
+                  <text class="mini-tag" x="408" y="38">VECTOR DB</text>
+                  <text class="mini-title" x="408" y="57">ChromaDB</text>
+                  <text class="mini-sub" x="408" y="74" data-svg-i18n="rag.dbSub">Top 3 chunks (5 .txt)</text>
+                </g>
+
+                <g class="mini-node">
+                  <rect x="596" y="20" width="154" height="76" rx="8" />
+                  <text class="mini-tag" x="606" y="38">OLLAMA LLM</text>
+                  <text class="mini-title" x="606" y="57">Llama 3.2</text>
+                  <text class="mini-sub" x="606" y="74" data-svg-i18n="rag.llmSub">Respuesta con contexto</text>
+                </g>
+              </svg>
+            </div>
+
+            <ul>
+              <li data-i18n-html="projects.p3Li1">
+                <strong>Indexación y chunking:</strong> Lectura de 5 archivos en <code>knowledge-base/</code> (FAQs, envíos, garantías, identidad y catálogo) vectorizados con <code>nomic-embed-text</code>.
+              </li>
+              <li data-i18n-html="projects.p3Li2">
+                <strong>Recuperación semántica:</strong> Almacenamiento persistente en <strong>ChromaDB</strong> (<code>roman_estore_db</code>) recuperando los 3 fragmentos más relevantes por consulta.
+              </li>
+              <li data-i18n-html="projects.p3Li3">
+                <strong>Control de alucinaciones:</strong> Generación mediante <strong>Llama 3.2</strong> en Ollama validada con pruebas de lógica de envíos, identidad corporativa y rechazo de productos inexistentes.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Ollama (Llama 3.2)</span>
+              <span class="tag">nomic-embed-text</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Gradio</span>
+            </div>
+            <div class="card-footer-actions">
+              <a class="btn btn-github" href="https://github.com/Romanchuchi/proyecto-ollama-RAG" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepoBtn">Ver código en GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- SECCIÓN 3: TRAYECTORIA (Experiencia + Formación) -->
@@ -451,7 +552,7 @@
               <img src="assets/logos/iticbcn.png" alt="Institut TIC de Barcelona" class="org-logo org-logo-wide" loading="lazy">
             </div>
             <div class="card-header">
-              <h3 data-i18n="edu.asixTitle">CFGS Administración de Sistemas Informáticos en Red (ASIX)</h3>
+              <h3 data-i18n="edu.asixTitle">CFGS Administración de Sistemas Informáticos en Red (ASIR)</h3>
             </div>
             <p class="meta">Institut TIC de Barcelona · 2024 – 2026</p>
           </article>
@@ -711,6 +812,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261222a" defer></script>
+  <script src="app.js?v=20261222b" defer></script>
 </body>
 </html>

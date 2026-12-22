@@ -118,6 +118,7 @@ aws cloudfront create-invalidation --distribution-id <TU_CLOUDFRONT_ID> --paths 
 - **v1.4 — Logos institucionales y contacto directo:** Logos oficiales de AWS Certifications, ESERP Business School, Institut TIC de Barcelona e Institut Viladomat en `site/assets/logos/` y menú rápido de contacto por email (Gmail Web + `mailto:` + copiar).
 - **v1.5 — Navegación por pestañas, LinkedIn/GitHub y ajuste de contraste oscuro:** Reorganización en 5 pestañas principales (`Sobre mí`, `Proyectos`, `Trayectoria`, `Certificaciones`, `Infraestructura`), botones de LinkedIn y GitHub, y mejora de contraste de tarjetas y logos en modo oscuro.
 - **v1.6 — Single-page scroll, Better Life, logo propio y Cisco Python 1:** Página continua con scroll-spy en las 5 pestañas, nuevo logo SVG (`romuchi-logo.svg`) como favicon y avatar, sección de hobbies en *Sobre mí*, proyecto [Better Life](https://github.com/Romanchuchi/Better-Life-Infraestructure) con esquema de arquitectura Docker en EC2, objetivo *Cisco Networking Academy — Fundamentos de Python 1*, y contador de visitas + enlace al repositorio movidos a *Infraestructura*.
+- **v1.7 — Línea temporal de proyectos, Ollama RAG, Roadmap 2027 y distinción visual botones/etiquetas:** Organización cronológica en `#proyectos` añadiendo [proyecto-ollama-RAG](https://github.com/Romanchuchi/proyecto-ollama-RAG) con su flujo RAG y bloque preparado para 2027, diferenciación de color entre botones pulsables y etiquetas estáticas, y adaptación `ASIR` (ES) / `ASIX` (CA) / `ASIR/ASIX` (EN).
 
 ---
 
